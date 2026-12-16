@@ -5,11 +5,9 @@ Everything you can do in the NiFi UI, you can also do with the **NiFi REST API**
 - 📍 Base URL: `https://<your-nifi-host>/nifi-api`
 - 📚 Interactive docs: ☰ ➡️ **Help** ➡️ **REST API**, or `https://<your-nifi-host>/nifi-docs/rest-api`
 
-<!-- TODO(sierra): fill in the NaaS hostname pattern and the supported authentication method for automation (client certificate / service account token). -->
-
 ## 🔐 Authentication
 
-On NaaS, automation should authenticate with **`<auth method>`**. Never use a personal account in a script 🙅.
+Scripts authenticate the same way NiFi is secured, typically with a **client certificate** or a **bearer token**. Never use a personal account in a script 🙅.
 
 ```bash
 # Example with a client certificate
@@ -57,4 +55,4 @@ If you get **409 Conflict**, someone changed it in the meantime: read again and 
 - Git registry clients (GitLab, GitHub...) are managed under `/controller/registry-clients`.
 - Property names in API calls must match the names shown in the UI exactly (check them with `GET /processors/{id}`).
 
-💡 Prefer **GitLab version control + CI** over hand‑written API scripts for deployments. See [GitLab CI templates](../03-version-control/gitlab-ci-templates.md).
+💡 For deployments, prefer [version control](../03-version-control/README.md) over hand‑written API scripts.

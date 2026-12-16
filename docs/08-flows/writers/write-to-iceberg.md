@@ -45,7 +45,6 @@ flowchart LR
 | `Bearer Token` | for `BEARER` 🔒 |
 | `Warehouse Location` | optional, depends on the catalog |
 
-<!-- TODO(sierra): fill in the org's Iceberg REST catalog URL, auth method and how customers get a client ID / namespace. -->
 
 ## 3️⃣ `PutIcebergRecord`
 

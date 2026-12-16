@@ -21,7 +21,7 @@ Controller services belong to a **process group** and are visible to that group 
 
 ![Controller services of a process group](../assets/screenshots/ui-controller-services-list.png)
 
-There are also **Management Controller Services** (☰ ➡️ Controller Settings) used by reporting tasks; on NaaS those are managed by us.
+There are also **Management Controller Services** (☰ ➡️ Controller Settings) used by reporting tasks.
 
 ## 🔄 Lifecycle
 

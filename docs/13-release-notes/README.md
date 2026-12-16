@@ -4,8 +4,6 @@ A quick, customer‑friendly summary of what each NiFi 2 version brought, from *
 
 📚 Full details: [Apache NiFi release notes](https://cwiki.apache.org/confluence/display/NIFI/Release+Notes).
 
-<!-- TODO(sierra): mark which version each NaaS / E2E environment runs. -->
-
 | Version | Released | In one line |
 |---|---|---|
 | [2.13.0](#2130) | Nov 2026 | Gitea registry client, virtual‑thread scheduling, Protobuf writer |

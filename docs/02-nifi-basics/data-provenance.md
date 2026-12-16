@@ -53,9 +53,6 @@ From the event's **Content** tab, **Replay** re‑sends the FlowFile (with its c
 
 ## ⏳ Retention
 
-Provenance and old content are kept for a limited time / size. On NaaS:
-<!-- TODO(sierra): fill in the NaaS provenance retention (time and size) and content archive retention. -->
-- Provenance events: `<retention>`
-- Content available for view/replay: `<retention>`
+Provenance events and old content are kept for a limited time / size, set by the NiFi administrator (`nifi.provenance.repository.max.storage.time` / `max.storage.size` and the content archive settings). Older events and content are deleted automatically.
 
 Need longer history? Use [Provenance monitoring](../04-monitoring/provenance-monitoring.md) to ship events elsewhere.

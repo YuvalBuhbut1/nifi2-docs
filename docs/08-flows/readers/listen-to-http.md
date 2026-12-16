@@ -13,7 +13,7 @@ flowchart LR
 | Property | Value | Notes |
 |---|---|---|
 | `Base Path` | `orders` | URL = `https://<host>:<port>/orders` |
-| `Listening Port` | `9443` | <!-- TODO(sierra): allowed port range on NaaS --> Ask us which ports are open on your NaaS |
+| `Listening Port` | `9443` | Any free port above 1024 on the NiFi nodes |
 | `SSL Context Service` | `StandardSSLContextService` (keystore = server cert) | Without it the endpoint is plain HTTP |
 | `Client Authentication` | `REQUIRED` for mTLS, `NONE` otherwise | Needs a truststore in the SSL service |
 | `Authorized Subject DN Pattern` | `CN=orders-app.*` | Only these client certs may send (mTLS) |
@@ -70,8 +70,6 @@ flowchart LR
 - Need to limit how fast data comes in? Add `ControlRate` right after `ListenHTTP` ([Limiting rates](../../07-logics/limiting-rates.md)).
 - `HTTP Protocols` enables HTTP/2.
 - `Listening Port for Health Check Requests` opens a separate port that answers health checks (handy for load balancers).
-
-<!-- SCREENSHOT-NEEDED: how the NaaS listener is exposed (OpenShift Route/Service) if customers configure it themselves. -->
 
 ## 🧯 Troubleshooting
 

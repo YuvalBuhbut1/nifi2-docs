@@ -1,14 +1,14 @@
 # 🗂️ Version control in NiFi 2
 
-Version control lets you **save, compare, roll back and share** your flows, just like code 💾. In NiFi 2 you version flows **directly in GitLab** 🎉.
+Version control lets you **save, compare, roll back and share** your flows, just like code 💾. In NiFi 2 you version flows **directly in a Git repository** (GitLab, GitHub, Bitbucket, Azure DevOps or Gitea) 🎉.
 
 ```mermaid
 flowchart LR
-    subgraph NiFi[💧 Your NaaS]
+    subgraph NiFi[💧 NiFi]
         PG[📦 Process Group]
-        RC[🔌 GitLab Registry Client]
+        RC[🔌 Git Registry Client]
     end
-    subgraph GitLab[🦊 GitLab project]
+    subgraph GitLab[🦊 Git repository]
         B1[📁 bucket: orders]
         B2[📁 bucket: payments]
         F1[📄 orders-ingest.json]
@@ -20,9 +20,9 @@ flowchart LR
 
 ## 📖 Words you need to know
 
-| Term | In GitLab it is... |
+| Term | In Git it is... |
 |---|---|
-| **Registry Client** | The connection from NiFi to one GitLab project (URL, token, branch, path) |
+| **Registry Client** | The connection from NiFi to one Git repository (URL, token, branch, path) |
 | **Branch** | A Git branch. You can choose it when you start versioning or import a flow |
 | **Bucket** | A **folder** in the repository (under the client's *Repository Path*) |
 | **Flow** | A **JSON file** inside the bucket folder |
@@ -36,7 +36,7 @@ flowchart LR
 | ⭐ (asterisk) | Locally modified | You changed something, not committed yet |
 | ⬆️ | Stale | A newer version exists in Git |
 | ⬆️⭐ | Locally modified **and** stale | Both. Revert or resolve before upgrading |
-| ❗ | Sync failure | NiFi can't reach GitLab (token? network?) |
+| ❗ | Sync failure | NiFi can't reach the Git server (token? network?) |
 
 ## 🧭 Everyday actions
 
@@ -67,7 +67,4 @@ To **import** a versioned flow, drag the **Import from Registry** icon (☁️) 
 
 ## 📚 Next steps
 
-- 🔌 [Connect your NaaS to a GitLab repo](connect-naas-to-gitlab.md)
-- 🧭 [Working methodology](working-methodology.md): branches, buckets, dev ➡️ prod
-- 🤖 [GitLab CI templates reference](gitlab-ci-templates.md)
 - 📄 [Flow definitions: download and upload](flow-definitions.md)

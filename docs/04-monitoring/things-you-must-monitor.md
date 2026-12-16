@@ -15,8 +15,6 @@ If you only set up a few alerts, make it these. Each one catches a problem **bef
 | 9 | 🧩 **Cluster nodes** | A node disconnected = less capacity, stuck data on it | `cluster_connected_node_count / cluster_total_node_count` | `< 1` |
 | 10 | 📭 **No data** where data is expected | The source stopped sending, silently | `MonitorActivity` processor, or `nifi_amount_flowfiles_received == 0` | No input for N minutes |
 
-<!-- TODO(sierra): link the ready-made NaaS alert rules / dashboards and how to subscribe to them. -->
-
 ## 📭 Detecting "no data" with `MonitorActivity`
 
 Put `MonitorActivity` right after your source:

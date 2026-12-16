@@ -22,7 +22,7 @@ flowchart LR
 | 3 | [🚰 Connections and queues](connections-and-queues.md) | Back pressure, expiration, prioritizers, load balancing, looking inside a queue |
 | 4 | [📦 Process groups, ports and funnels](process-groups-and-ports.md) | Organizing a flow, passing data between groups, group‑level settings |
 | 5 | [🔑 Parameter Contexts](../02-nifi-basics/parameter-contexts.md) | Making a flow reusable across DEV / PROD |
-| 6 | [🗂️ Version control](../03-version-control/README.md) | Saving your flow in GitLab, sharing it as a flow definition |
+| 6 | [🗂️ Version control](../03-version-control/README.md) | Saving versions of your flow, sharing it as a flow definition |
 
 When you need custom logic that no processor provides:
 - 🐍 [Python processors](python-processors.md): write your own processor in Python.

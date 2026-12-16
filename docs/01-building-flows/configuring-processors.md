@@ -62,7 +62,7 @@ NiFi uses **6 fields**: `second minute hour day-of-month month day-of-week`.
 | `0 30 6 1 * *` | 06:30 on the 1st of every month |
 | `0 0 8,20 * * *` | 08:00 and 20:00 every day |
 
-⚠️ Times are in the **NiFi server's time zone**. <!-- TODO(sierra): state the time zone NaaS clusters run in. -->
+⚠️ Times are in the **NiFi server's time zone**.
 
 ### Concurrent Tasks
 

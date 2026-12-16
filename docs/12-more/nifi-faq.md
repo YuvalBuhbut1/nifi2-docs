@@ -10,7 +10,7 @@ Quick answers to the questions we get the most 🙋.
 Read [NiFi for Dummies](nifi-for-dummies.md), then build [your first flow](../01-building-flows/your-first-flow.md) step by step 🐣.
 
 **How do I save and share my flow?**
-Put the process group under [version control in GitLab](../03-version-control/README.md). For a one‑off copy, [download a flow definition](../03-version-control/flow-definitions.md).
+Put the process group under [version control](../03-version-control/README.md). For a one‑off copy, [download a flow definition](../03-version-control/flow-definitions.md).
 
 **How do I keep DEV and PROD values apart?**
 With [Parameter Contexts](../02-nifi-basics/parameter-contexts.md): the same flow, a different context per environment.

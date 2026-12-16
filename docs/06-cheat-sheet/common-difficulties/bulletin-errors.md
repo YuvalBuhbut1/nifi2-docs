@@ -8,7 +8,7 @@ The most common error messages we see, what they mean and how to fix them. Use y
 
 | Bulletin contains | Meaning | Fix |
 |---|---|---|
-| `UnknownHostException` | The hostname can't be resolved (DNS) | Check the spelling, that the host exists, and that NaaS can resolve it |
+| `UnknownHostException` | The hostname can't be resolved (DNS) | Check the spelling, that the host exists, and that the NiFi nodes can resolve it |
 | `Connection refused` | Host reachable, nothing listening on that port | Check port, that the service is up |
 | `connect timed out` / `SocketTimeoutException` | Network path blocked or service too slow | Check firewall rules / network policy, raise timeouts |
 | `No route to host` | Network path blocked | Firewall / network policy request |
@@ -41,7 +41,7 @@ The most common error messages we see, what they mean and how to fix them. Use y
 | `Cannot get a connection, pool error Timeout waiting for idle object` | Pool exhausted | Raise `Max Total Connections`, lower concurrent tasks, check slow queries |
 | `ORA-00001` / `duplicate key` | Unique constraint violated | Use `UPSERT`, or dedupe first |
 | `Unmatched column` | Record field has no matching column | Check `Unmatched Field/Column Behavior` and field names |
-| `ClassNotFoundException: <driver>` | JDBC driver not found | Check `Database Driver Locations` / ask us to add the driver |
+| `ClassNotFoundException: <driver>` | JDBC driver not found | Check `Database Driver Locations`: the driver `.jar` must exist at that path on every node |
 
 ## 🧱 Flow & content
 

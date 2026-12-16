@@ -32,7 +32,7 @@ flowchart LR
 | Logs / text | `GrokReader`, `SyslogReader` | `FreeFormTextRecordSetWriter` |
 | Protobuf | `ProtobufReader` | `StandardProtobufWriter` |
 
-¹ The Parquet NAR is not part of the default Apache NiFi 2 build. Ask us if you need it on your NaaS (see [NAR plugins](../10-naas/nar-plugins.md)).
+¹ The Parquet NAR is not part of the default Apache NiFi 2 build.
 
 ## 📐 Schemas
 

@@ -8,9 +8,6 @@ This tour shows you around the NiFi 2 user interface: the canvas, the toolbar, t
 
 ![NiFi 2 login page](../assets/screenshots/ui-login.png)
 
-<!-- TODO(sierra): replace with a screenshot of the NaaS login (OIDC / certificate) if it differs, or link to the Auto Login extension. -->
-On our NaaS clusters you'll usually be logged in automatically, see [NiFi Auto Login](../11-extensions/nifi-auto-login.md).
-
 ## 🖼️ 2. The canvas
 
 ![The NiFi 2 canvas with process groups](../assets/screenshots/ui-canvas-root-with-groups.png)

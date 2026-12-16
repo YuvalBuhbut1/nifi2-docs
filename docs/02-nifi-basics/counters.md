@@ -38,7 +38,7 @@ After a while ☰ ➡️ **Counters** shows `orders.NEW`, `orders.PAID`, `orders
 ## 🤖 Reading counters from a script
 
 ```bash
-curl -s -H "Authorization: Bearer $TOKEN" "https://<my-naas>/nifi-api/counters" \
+curl -s -H "Authorization: Bearer $TOKEN" "https://<your-nifi-host>/nifi-api/counters" \
   | jq '.counters.aggregateSnapshot.counters[] | {name, value}'
 ```
 

@@ -24,7 +24,6 @@ With the older `javax` jar (`com.ibm.mq.allclient`) or class you'll get:
 ClassCastException: class com.ibm.mq.jms.MQConnectionFactory cannot be cast to class jakarta.jms.ConnectionFactory
 ```
 
-<!-- TODO(sierra): fill in where the IBM MQ Jakarta client jar is available on NaaS (path for "JMS Client Libraries"). -->
 
 ## 1️⃣ `JMSConnectionFactoryProvider`
 

@@ -45,7 +45,7 @@ Right‑click the group ➡️ **Configure**:
 | **Process Group FlowFile Concurrency** | **Unbounded** (default), **Single FlowFile Per Node** or **Single Batch Per Node**: how much data may be inside the group at once |
 | **Process Group Outbound Policy** | **Stream When Available** (default) or **Batch Output**: hold data at the output ports until everything that came in together is done |
 | **Default FlowFile Expiration**, **Default Back Pressure** thresholds | Defaults for **new** connections created inside this group |
-| **Log File Suffix** | Write this group's log messages to their own log file. <!-- TODO(sierra): say whether customers can read per-group log files on NaaS. --> |
+| **Log File Suffix** | Write this group's log messages to their own log file. |
 
 💡 **Single FlowFile Per Node** + **Batch Output** together give you "process one file completely, then the next one". Useful when the steps inside must not mix data from different files.
 
@@ -72,7 +72,7 @@ flowchart LR
 
 💡 A group can have several output ports, such as `success` and `failure`, just like a processor has relationships.
 
-⚠️ Ports on the **top‑level** canvas are special: they receive data from **other NiFi clusters** (site‑to‑site). Talk to us before using them. <!-- TODO(sierra): site-to-site policy on NaaS. -->
+⚠️ Ports on the **top‑level** canvas are special: they receive data from **other NiFi clusters** (site‑to‑site).
 
 ---
 
@@ -108,8 +108,6 @@ With **Execution Engine** = **Stateless**, the whole group runs like **one big t
 | Short, fast flows where partial results are worse than a retry | Very large files |
 
 When you choose Stateless, two more settings appear: **Max Concurrent Tasks** and **Stateless Flow Timeout**.
-
-<!-- TODO(sierra): state whether stateless groups are allowed / recommended on NaaS. -->
 
 ---
 

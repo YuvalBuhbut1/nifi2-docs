@@ -1,9 +1,6 @@
 # 📊 Metrics breakdown
 
-NiFi exposes **Prometheus metrics** for every component: processors, connections, process groups, the JVM and the repositories. On NaaS these feed the dashboards and alerts 📈.
-
-<!-- TODO(sierra): link the NaaS Grafana dashboards and explain how customers get access. -->
-<!-- SCREENSHOT-NEEDED: the main NaaS Grafana dashboard. -->
+NiFi exposes **Prometheus metrics** for every component: processors, connections, process groups, the JVM and the repositories. Any Prometheus‑compatible tool can scrape them and build dashboards and alerts 📈.
 
 - 📍 Endpoint: `https://<nifi-host>/nifi-api/flow/metrics/prometheus`
 

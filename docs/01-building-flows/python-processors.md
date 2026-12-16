@@ -35,7 +35,7 @@ class UppercaseContent(FlowFileTransform):
     class ProcessorDetails:
         version = '1.0.0'
         description = 'Converts the FlowFile content to upper case.'
-        tags = ['text', 'uppercase', 'sierra']
+        tags = ['text', 'uppercase', 'example']
         dependencies = []          # e.g. ['pandas==2.2.3']
 
     PREFIX = PropertyDescriptor(
@@ -102,13 +102,9 @@ For secrets, add `sensitive=True` to the descriptor.
 
 ---
 
-## 🚚 Getting your processor onto your NaaS
+## 🚚 Where NiFi loads Python processors from
 
-<!-- TODO(sierra): describe how customers deliver Python processors to their NaaS (e.g. GitLab repo + CI that mounts the code into the python extensions directory, or a request form), and the review process. -->
-
-Python processors are deployed like [NAR plugins](../10-naas/nar-plugins.md): you provide the code, we make it available on your cluster. Contact us to set it up.
-
-On the NiFi side, processors are picked up from the Python extensions directory (`nifi.python.extensions.source.directory.default`). A new or changed processor appears in **Add Processor** after about a minute, with no restart.
+Processors are picked up from the Python extensions directory (`nifi.python.extensions.source.directory.default`). A new or changed processor appears in **Add Processor** after about a minute, with no restart.
 
 ## 🧪 Testing tips
 

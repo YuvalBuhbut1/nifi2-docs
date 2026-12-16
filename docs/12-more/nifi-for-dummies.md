@@ -62,5 +62,5 @@ flowchart LR
 1. 🎨 [NiFi 2 UI tour](../00-start-here/nifi-2-ui-tour.md)
 2. 🔌 Pick a [Reader](../08-flows/readers/README.md) and a [Writer](../08-flows/writers/README.md)
 3. 🧠 Add [Logics](../07-logics/README.md)
-4. 🗂️ [Version it in GitLab](../03-version-control/README.md)
+4. 🗂️ [Version it](../03-version-control/README.md)
 5. 🥷 Level up with [NiFi Ninja](nifi-ninja.md)

@@ -13,8 +13,6 @@ flowchart LR
     F --> E[(🔎 Elasticsearch<br/>provenance-*)]
 ```
 
-<!-- TODO(sierra): document whether provenance export is offered on NaaS (reporting tasks are managed by the platform team), and the request process. -->
-
 ## 🎯 What to keep
 
 Provenance is **very** chatty. Keep only what you need:

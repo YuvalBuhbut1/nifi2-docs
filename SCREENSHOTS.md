@@ -1,6 +1,6 @@
 # 📸 Screenshots: what we have and what is still missing
 
-All images live in [`docs/assets/screenshots/`](docs/assets/screenshots/). The 48 images already there were taken from a clean **Apache NiFi 2.13.0** with a small demo flow, so they show the real NiFi 2 UI but **not** our NaaS / E2E environments.
+All images live in [`docs/assets/screenshots/`](docs/assets/screenshots/). The 46 images already there were taken from a clean **Apache NiFi 2.13.0** with a small demo flow.
 
 ## ✍️ Conventions
 
@@ -21,21 +21,11 @@ grep -rn "SCREENSHOT-NEEDED" docs
 
 | Page | What to capture | Why it matters |
 |---|---|---|
-| [metrics-breakdown.md](docs/04-monitoring/metrics-breakdown.md) | The main NaaS Grafana dashboard | Customers look at it every day; a picture makes the metric names concrete |
-| [otel-me-what.md](docs/05-otel/otel-me-what.md) | A trace in our tracing UI: Kafka ➡️ NiFi processors ➡️ Elasticsearch | OTel is abstract until you see one trace |
-| [nifi-auto-login.md](docs/11-extensions/nifi-auto-login.md) | The Auto Login extension popup / options page | Install guides without pictures generate support tickets |
-| [connect-naas-to-gitlab.md](docs/03-version-control/connect-naas-to-gitlab.md) | Internal GitLab "Add project access token" page (role Maintainer, scope `api`) | The most common place customers get stuck |
-| [connect-naas-to-gitlab.md](docs/03-version-control/connect-naas-to-gitlab.md) | NiFi "Start Version Control" dialog with the GitLab client, branch and bucket | Needs a reachable GitLab, so could not be captured here |
-| [listen-to-http.md](docs/08-flows/readers/listen-to-http.md) | How a NaaS listener is exposed (OpenShift Route / Service) | Only if customers configure it themselves |
 | [flow-definitions.md](docs/03-version-control/flow-definitions.md) | "Create Process Group" dialog with the upload icon highlighted | Key step of sharing flows between teams |
 
 ## 💡 Recommended additions (not marked yet)
 
 These pages work without images, but a screenshot would help a lot:
 
-1. **NaaS / E2E request forms** (ServiceNow or wherever customers open requests): in [when-to-contact-whom.md](docs/00-start-here/when-to-contact-whom.md) and the [E2E pages](docs/09-e2e/README.md).
-2. **Create Connection dialog** (relationship check boxes) in [your-first-flow.md](docs/01-building-flows/your-first-flow.md) step 5.
-3. **Org-specific targets**: the DataPower and Alteon pages in [write-to-datapower.md](docs/08-flows/writers/write-to-datapower.md) and [distributing-load-between-targets.md](docs/07-logics/distributing-load-between-targets.md).
-4. **A real bulletin from a customer flow** (anonymized) in [what-is-a-bulletin.md](docs/04-monitoring/what-is-a-bulletin.md).
-5. **GitLab merge request of a flow change** (the JSON diff) in [working-methodology.md](docs/03-version-control/working-methodology.md).
-6. **NAR upload / request process** in [nar-plugins.md](docs/10-naas/nar-plugins.md).
+1. **Create Connection dialog** (relationship check boxes) in [your-first-flow.md](docs/01-building-flows/your-first-flow.md) step 5.
+2. **A real bulletin from a customer flow** (anonymized) in [what-is-a-bulletin.md](docs/04-monitoring/what-is-a-bulletin.md).

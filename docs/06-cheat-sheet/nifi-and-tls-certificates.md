@@ -40,8 +40,6 @@ flowchart LR
 | `Truststore Type` | `PKCS12` |
 | `TLS Protocol` | `TLS` (negotiates the best) |
 
-<!-- TODO(sierra): document where certificate files live on NaaS pods (mount path), and how customers request a certificate / add a CA. -->
-
 ## 🔧 openssl / keytool recipes
 
 ```bash

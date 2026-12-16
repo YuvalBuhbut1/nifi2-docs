@@ -53,12 +53,11 @@ flowchart LR
 
 ## 💡 Good to know ⚠️
 
-- On NaaS we recommend **Redis** (`RedisDistributedMapCacheClientService`) over the built‑in `MapCacheClientService` / `MapCacheServer`: it is shared, persistent and survives restarts.
+- Prefer **Redis** (`RedisDistributedMapCacheClientService`) over the built‑in `MapCacheClientService` / `MapCacheServer`: it is shared, persistent and survives restarts.
 - The Redis cache uses **Lua scripts**. If Redis uses ACLs, the NiFi user needs **`EVAL`**, **`GET`**, **`SET`** on the cache keys, or you'll see `NOPERM` errors:
   ```text
   ACL SETUSER nifi on >secret ~* +get +set +eval +del +exists +scan +ping
   ```
-  <!-- TODO(sierra): confirm the exact ACL list required on the org's Redis. -->
 
 ## 🧯 Troubleshooting
 

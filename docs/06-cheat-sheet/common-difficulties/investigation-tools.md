@@ -35,5 +35,3 @@ To test a hypothesis without touching production:
 1. Copy the suspicious processor (Ctrl/⌘ + C) into a new test process group.
 2. Feed it with `GenerateFlowFile` using a copy of the real content (download it from provenance).
 3. Change one thing at a time ✅.
-
-<!-- TODO(sierra): document how customers access NiFi logs on NaaS (log forwarding / Kibana / OpenShift console). -->

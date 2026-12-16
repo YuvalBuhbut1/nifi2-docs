@@ -40,8 +40,6 @@ For HTTPS set `SSL Context Service` (with a **keystore**: the server certificate
 
 👉 Step by step: [Listen to HTTP](../08-flows/readers/listen-to-http.md)
 
-<!-- TODO(sierra): explain how a NaaS listener is exposed outside the cluster (OpenShift Route / Service, allowed ports, request process). -->
-
 ## 🧯 Common errors
 
 See [Bulletin errors ➡️ TLS](common-difficulties/bulletin-errors.md#-tls--certificates).

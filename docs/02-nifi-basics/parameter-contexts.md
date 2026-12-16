@@ -60,10 +60,8 @@ If two inherited contexts define the same name, the one **higher in the inherita
 
 A **Parameter Provider** fills a context from an external source, so secrets don't have to be typed into NiFi. NiFi 2.13 includes providers for Kubernetes secrets, HashiCorp Vault, environment variables, databases and the major clouds.
 
-<!-- TODO(sierra): document which providers are enabled on NaaS (e.g. KubernetesSecretParameterProvider) and how customers request a secret. -->
-
 ## ✅ Good practices
 
 - 🏷️ One context per **flow and environment**: `orders-dev`, `orders-prod`. Promote by switching contexts, not by editing processors.
-- 🗂️ When versioning in GitLab, non‑sensitive parameter values are saved too, and sensitive values are **never** saved.
+- 🗂️ When versioning a flow, non‑sensitive parameter values are saved too, and sensitive values are **never** saved.
 - 📝 Fill in the **description** of each parameter: future‑you will thank you 🙏.

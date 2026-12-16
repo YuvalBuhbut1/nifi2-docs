@@ -19,7 +19,7 @@ All need a `DBCPConnectionPool` (or `HikariCPConnectionPool`).
 |---|---|
 | `Database Connection URL` | `jdbc:postgresql://db.internal:5432/orders` · `jdbc:oracle:thin:@//db:1521/ORCL` · `jdbc:sqlserver://db:1433;databaseName=orders;encrypt=true` |
 | `Database Driver Class Name` | `org.postgresql.Driver` · `oracle.jdbc.OracleDriver` · `com.microsoft.sqlserver.jdbc.SQLServerDriver` |
-| `Database Driver Locations` | Path to the driver `.jar` <!-- TODO(sierra): where JDBC drivers live on NaaS / how to request one --> |
+| `Database Driver Locations` | Path to the driver `.jar` |
 | `Database User` / `Password` | `#{db.user}` / `#{db.password}` 🔒 |
 | `Max Total Connections` | `8` |
 | `Validation Query` | `SELECT 1` (Oracle: `SELECT 1 FROM DUAL`) |

@@ -68,7 +68,6 @@ Add `@timestamp` if your data doesn't have it, with `UpdateRecord`:
 | `Replacement Value Strategy` | `literal-value` |
 | ➕ `/@timestamp` | `${now():format("yyyy-MM-dd'T'HH:mm:ss.SSSXXX")}` |
 
-<!-- TODO(sierra): add the org's naming convention for data streams / index templates. -->
 
 ## 📤 Outputs
 

@@ -31,8 +31,6 @@ Logging helps you see what's flowing and why something failed. NiFi 2 gives you 
 
 To the NiFi application log (`nifi-app.log`) of the node that processed the FlowFile. Also, a `warn`/`error` log message shows up as a **bulletin** on the processor (if its Bulletin Level allows it) 🔔.
 
-<!-- TODO(sierra): explain how customers search NiFi logs on NaaS (e.g. Kibana index / OpenShift logging) and the retention. -->
-
 ## 🧭 Patterns
 
 ```mermaid
