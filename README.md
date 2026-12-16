@@ -87,6 +87,9 @@ All examples and screenshots were taken on **Apache NiFi 2.13.0** (the current r
 - [NaaS terms of use](docs/10-naas/naas-terms-of-use.md)
 - [NAR plugins](docs/10-naas/nar-plugins.md)
 
+### 📰 Release notes
+- [NiFi 2 release notes, in short (2.0.0 ➡️ 2.13.0)](docs/13-release-notes/README.md)
+
 ### 🧩 Extensions & more
 - [NiFi Auto Login](docs/11-extensions/nifi-auto-login.md)
 - [NiFi for Dummies](docs/12-more/nifi-for-dummies.md)
