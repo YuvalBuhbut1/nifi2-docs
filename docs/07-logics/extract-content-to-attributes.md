@@ -2,7 +2,7 @@
 
 Pull a few values out of the content into **attributes**, so you can route on them, name files with them, or use them in properties 🎯.
 
-> ⚠️ Extract only **small** values (IDs, types, dates). Never copy whole payloads into attributes, see [Attributes](../02-nifi-basics/attributes.md#-good-practices).
+> ⚠️ Extract only **small** values (IDs, types, dates). Never copy whole payloads into attributes, see [Attributes](../02-nifi-basics/attributes.md#%EF%B8%8F-good-practices).
 
 ## 🧾 From JSON: `EvaluateJsonPath`
 

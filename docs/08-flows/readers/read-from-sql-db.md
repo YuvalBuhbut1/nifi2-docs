@@ -64,4 +64,4 @@ With an incoming FlowFile, the query runs **per FlowFile** (great for lookups); 
 
 ## 🧯 Troubleshooting
 
-See [Bulletin errors ➡️ Databases](../../06-cheat-sheet/common-difficulties/bulletin-errors.md#-databases).
+See [Bulletin errors ➡️ Databases](../../06-cheat-sheet/common-difficulties/bulletin-errors.md#%EF%B8%8F-databases).

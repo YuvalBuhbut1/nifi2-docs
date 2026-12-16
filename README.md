@@ -8,6 +8,8 @@ Here you'll find explanations of complex NiFi concepts, step‑by‑step guides 
 > 🔄 **Migrating from NiFi 1?** Go straight to the [Migration Guide](docs/01-migration/README.md).
 > 🆘 **Something is broken?** Jump to the [Cheat Sheet](docs/06-cheat-sheet/README.md) or see [when to contact whom](docs/00-start-here/when-to-contact-whom.md).
 
+🌐 **Prefer a website?** The same docs are built into a searchable Docusaurus site, see [website/README.md](website/README.md).
+
 All examples and screenshots were taken on **Apache NiFi 2.13.0** (the current release at the time of writing).
 
 ---

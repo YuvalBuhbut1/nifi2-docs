@@ -1,0 +1,13 @@
+.hero{background:linear-gradient(135deg,#0f4c66,#1d7fa3);color:#fff;padding:4rem 1.25rem}
+.heroInner{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(2rem,4vw,3.2rem);line-height:1.08;margin-bottom:1rem}
+.hero p{font-size:1.15rem;opacity:.92;max-width:34rem}
+.buttons{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.shot{width:100%;border-radius:12px;box-shadow:0 20px 50px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.25)}
+.cards{max-width:1240px;margin:2.5rem auto 4rem;padding:0 1.25rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.25rem}
+.card{display:block;padding:1.5rem;border-radius:12px;border:1px solid var(--ifm-color-emphasis-200);background:var(--ifm-background-surface-color);color:inherit;transition:transform .15s,box-shadow .15s}
+.card:hover{text-decoration:none;color:inherit;transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,0,0,.1)}
+.card h3{margin:.5rem 0}.card p{margin:0;opacity:.8}
+.emoji{font-size:2rem}
+@media(max-width:900px){.heroInner{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}}

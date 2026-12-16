@@ -10,7 +10,7 @@ Before we migrate your NaaS environment to NiFi 2, please make sure **all** of t
 - [ ] **No Event Driven** processors. Switch them to **Timer Driven**.
 - [ ] **No removed processors** (e.g. `GetHTTP`, `PostHTTP`, `*_2_6` Kafka processors, `PutElasticsearchHttp`, `GetJMSQueue`). ([full list](deprecated-components.md))
 - [ ] **`ExecuteScript`** only uses **Groovy** (or is replaced by a Python processor). ([how](scripting-migration.md))
-- [ ] **Cron** schedules are valid for NiFi 2 (no 7th "year" field; see [deprecated features](deprecated-features.md#-cron-scheduling)).
+- [ ] **Cron** schedules are valid for NiFi 2 (no 7th "year" field; see [deprecated features](deprecated-features.md#%EF%B8%8F-cron-scheduling)).
 - [ ] Every process group you care about is **under version control** in GitLab. ([how](../03-version-control/connect-naas-to-gitlab.md))
 
 ### 🔐 Security & connectivity
