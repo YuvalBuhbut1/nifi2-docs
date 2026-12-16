@@ -8,7 +8,7 @@ Make data smaller before sending it, or unpack archives you receive 📦.
 |---|---|
 | Compress **one** FlowFile (gzip, bzip2, xz, lz4, snappy, zstd...) | `CompressContent` (Mode = `compress`) or `ModifyCompression` |
 | Decompress one FlowFile | `CompressContent` (Mode = `decompress`) or `ModifyCompression` |
-| Change compression (e.g. gzip ➡️ zstd) in one step | `ModifyCompression` 🆕 |
+| Change compression (e.g. gzip ➡️ zstd) in one step | `ModifyCompression` |
 | Put **many** FlowFiles into one **ZIP / TAR** | `MergeContent` (Merge Format = `ZIP` / `TAR`) |
 | **Unzip / untar** an archive into individual files | `UnpackContent` |
 | Compress records while writing | `JsonRecordSetWriter` ➡️ `Compression Format` |

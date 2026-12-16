@@ -20,12 +20,8 @@ Sends data line by line over **TCP** to an Elastic ingest endpoint (e.g. a Logst
 | Delimiter | Usually a newline |
 | TLS | Whether the endpoint uses TLS |
 
-## ⚙️ Under the hood (NiFi 2)
+## ⚙️ Under the hood
 
 `PutTCP` (with an optional SSL Context Service).
-
-## 🔄 NiFi 2 impact for you
-
-✅ **None.** This building block behaves the same after the move to NiFi 2.
 
 ⬅️ Back to [E2E home](../README.md)

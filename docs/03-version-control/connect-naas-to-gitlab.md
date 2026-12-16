@@ -2,7 +2,7 @@
 
 This guide connects your NiFi 2 cluster to a GitLab project, so you can version your flows there. ⏱️ About 10 minutes.
 
-> 🟦 NaaS only. On NiFi 1 this used NiFi Registry, see [NiFi Registry (legacy)](nifi-registry-legacy.md).
+> 🟦 NaaS only.
 
 ## ✅ Before you start
 

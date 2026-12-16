@@ -25,8 +25,8 @@ flowchart LR
 | Service | When |
 |---|---|
 | `StandardSSLContextService` | You have **PKCS12 / JKS / BCFKS** keystore & truststore files ✅ most common |
-| `StandardRestrictedSSLContextService` | Same, limited to TLS 1.2+ (deprecated in 2.7, prefer `StandardSSLContextService` with `TLS Protocol` = `TLSv1.3`/`TLSv1.2`) |
-| `PEMEncodedSSLContextProvider` | You have **PEM** files (cert + key + CA), e.g. from Kubernetes secrets 🆕 |
+| `StandardRestrictedSSLContextService` | Same, limited to TLS 1.2+ (prefer `StandardSSLContextService` with `TLS Protocol` = `TLSv1.3`/`TLSv1.2`) |
+| `PEMEncodedSSLContextProvider` | You have **PEM** files (cert + key + CA), e.g. from Kubernetes secrets |
 
 `StandardSSLContextService` properties:
 
@@ -62,14 +62,13 @@ keytool -importcert -noprompt -alias org-root-ca -file ca.crt \
 # 📋 List what's inside a keystore / truststore
 keytool -list -v -keystore truststore.p12 -storetype PKCS12
 
-# 🔁 PKCS1 ("BEGIN RSA PRIVATE KEY") ➡️ PKCS8 ("BEGIN PRIVATE KEY"), needed from NiFi 2.13
+# 🔁 PKCS1 ("BEGIN RSA PRIVATE KEY") ➡️ PKCS8 ("BEGIN PRIVATE KEY"), required by NiFi
 openssl pkcs8 -topk8 -nocrypt -in key-pkcs1.pem -out key-pkcs8.pem
 ```
 
-## ⚠️ NiFi 2 changes
+## ⚠️ Good to know
 
-- 🆕 **PKCS8 only** for PEM private keys from 2.13 (`StandardPrivateKeyService`). Keys starting with `-----BEGIN RSA PRIVATE KEY-----` must be converted (recipe above).
-- ❌ **OCSP** checking of client certificates was removed (2.7).
+- **PKCS8 only** for PEM private keys (`StandardPrivateKeyService`). Keys starting with `-----BEGIN RSA PRIVATE KEY-----` must be converted first (recipe above).
 - ✅ `PEMEncodedSSLContextProvider` makes using Kubernetes TLS secrets much simpler.
 
 ## 🧯 Troubleshooting

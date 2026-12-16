@@ -37,10 +37,10 @@ See [Read from Mongo](../readers/read-from-mongo.md#1️⃣-mongodbcontrollerser
 | `Update Mode` | `doc` (replace the doc) / `operators` (content uses `$set`, `$inc`...) |
 | `Update Method` | `one` / `many` |
 
-## 🔄 Coming from NiFi 1?
+## 💡 Good to know
 
-- The processor‑level `Mongo URI` (and user/password) properties are gone ➡️ use `Client Service`.
-- 💡 `PutMongoBulkOperations` handles mixed insert/update/delete batches.
+- The connection lives in the `Client Service` (`MongoDBControllerService`).
+- `PutMongoBulkOperations` handles mixed insert/update/delete batches.
 
 ## 🧯 Troubleshooting
 

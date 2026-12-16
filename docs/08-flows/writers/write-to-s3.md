@@ -38,10 +38,10 @@ flowchart LR
 
 `s3.bucket`, `s3.key`, `s3.etag`, `s3.url`, `s3.version`, `s3.contenttype`… and on errors `s3.statusCode`, `s3.errorCode`, `s3.errorMessage`.
 
-## 🔄 Coming from NiFi 1?
+## 💡 Good to know
 
 - Credentials only via `AWSCredentialsProviderControllerService`.
-- 💡 `Resource Transfer Source` = `FILE_RESOURCE_SERVICE` uploads a local file **without** loading it into NiFi's content repository.
+- `Resource Transfer Source` = `FILE_RESOURCE_SERVICE` uploads a local file **without** loading it into NiFi's content repository.
 
 ## 🧯 Troubleshooting
 

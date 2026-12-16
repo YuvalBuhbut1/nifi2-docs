@@ -32,9 +32,9 @@ The file name is the FlowFile's `filename` attribute. Change it first with `Upda
 - 🧩 Use `Temporary Suffix` whenever another system picks files up from the share.
 - 🔑 The user needs **write** (and **delete**, for the rename / replace) permission.
 
-## 🔄 Coming from NiFi 1?
+## 💡 Good to know
 
-`PutSmbFile` works the same way; the option to use a shared `SmbjClientProviderService` (`Connection Configuration Strategy`) keeps credentials in one place ✅.
+- A shared `SmbjClientProviderService` (`Connection Configuration Strategy` = `Controller Service`) keeps credentials in one place ✅.
 
 ## 🧯 Troubleshooting
 

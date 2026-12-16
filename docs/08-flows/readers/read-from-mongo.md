@@ -43,9 +43,9 @@ flowchart LR
 - Query on a timestamp with a parameter/attribute: `{ "created": { "$gt": { "$date": "${last.run}" } } }`, keeping `last.run` with `UpdateAttribute` (**Store State** = `Store state locally`) or a [cache](../writers/write-to-distributed-map-cache-redis.md).
 - Or have the producer publish changes to Kafka (Change Streams ➡️ Kafka) and [read from Kafka](read-from-kafka.md) ✅ the most robust option.
 
-## 🔄 Coming from NiFi 1?
+## 💡 Good to know
 
-- The processor‑level `Mongo URI` property is gone: create a `MongoDBControllerService` and select it in **Client Service**.
+- The connection (URI, user, password) lives in a `MongoDBControllerService`, selected in **Client Service**. One service can serve every Mongo processor in the group.
 
 ## 🧯 Troubleshooting
 

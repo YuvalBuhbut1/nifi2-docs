@@ -21,6 +21,29 @@ Use the `UpdateCounter` processor:
 
 Some processors also update counters on their own (for example `ExecuteScript` via `session.adjustCounter(...)`).
 
+## 🛠️ Example: count orders per status
+
+```mermaid
+flowchart LR
+    E[EvaluateJsonPath<br/>order.status] --> C["UpdateCounter<br/>orders.${order.status}"] --> N[next step]
+```
+
+| Property | Value |
+|---|---|
+| `Counter Name` | `orders.${order.status}` |
+| `Delta` | `1` |
+
+After a while ☰ ➡️ **Counters** shows `orders.NEW`, `orders.PAID`, `orders.CANCELLED` with their totals. To count **records** in a record‑based flow, use `Delta` = `${record.count}`.
+
+## 🤖 Reading counters from a script
+
+```bash
+curl -s -H "Authorization: Bearer $TOKEN" "https://<my-naas>/nifi-api/counters" \
+  | jq '.counters.aggregateSnapshot.counters[] | {name, value}'
+```
+
+See [NiFi API](nifi-api.md) for how to authenticate.
+
 ## ⚠️ Things to know
 
 - Counters are **in memory**: they reset when NiFi restarts.

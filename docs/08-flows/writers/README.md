@@ -1,6 +1,6 @@
 # 📤 Writers: sending data out of NiFi
 
-Step‑by‑step recipes for writing to the systems our customers use most. Checked against **NiFi 2.13** ✅, each with a **"Coming from NiFi 1?"** section 🔄.
+Step‑by‑step recipes for writing to the systems our customers use most. Checked against **NiFi 2.13** ✅, each with a **"Good to know"** section 💡.
 
 | Destination | Recipe | Main processors |
 |---|---|---|
@@ -17,4 +17,3 @@ Step‑by‑step recipes for writing to the systems our customers use most. Chec
 | 📁 Windows share (SMB) | [Write to SMB share](write-to-smb-share.md) | `PutSmbFile` |
 | 📬 IBM MQ | [Write to IBM MQ](write-to-ibm-mq.md) | `PublishJMS` |
 
-> 💡 In NiFi 1 the docs had separate pages for Elastic "Index" and "Data Stream", Iceberg "PutIcebergRecord" and "Iceberg‑S3", and "WMQ" vs "WMQ in NiFi 2". Each pair is one page here.

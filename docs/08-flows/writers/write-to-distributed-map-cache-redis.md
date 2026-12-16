@@ -51,10 +51,10 @@ flowchart LR
 
 `DetectDuplicate`: `Cache Entry Identifier` = `${order.id}`, `Age Off Duration` = `1 hour`, `Distributed Cache Service` = Redis client ➡️ route `duplicate` to log / drop.
 
-## 🔄 Coming from NiFi 1? ⚠️
+## 💡 Good to know ⚠️
 
-- `DistributedMapCacheClientService` / `DistributedMapCacheServer` were **renamed** `MapCacheClientService` / `MapCacheServer`. On NaaS we recommend **Redis** instead (shared, persistent, survives restarts).
-- 🆕 **NiFi 2.13:** the Redis cache uses **Lua scripts** instead of `WATCH/MULTI/EXEC`. If Redis uses ACLs, the NiFi user needs **`EVAL`**, **`GET`**, **`SET`** on the cache keys, or you'll see `NOPERM` errors:
+- On NaaS we recommend **Redis** (`RedisDistributedMapCacheClientService`) over the built‑in `MapCacheClientService` / `MapCacheServer`: it is shared, persistent and survives restarts.
+- The Redis cache uses **Lua scripts**. If Redis uses ACLs, the NiFi user needs **`EVAL`**, **`GET`**, **`SET`** on the cache keys, or you'll see `NOPERM` errors:
   ```text
   ACL SETUSER nifi on >secret ~* +get +set +eval +del +exists +scan +ping
   ```

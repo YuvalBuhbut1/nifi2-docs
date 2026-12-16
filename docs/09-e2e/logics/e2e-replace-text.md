@@ -20,12 +20,8 @@ Searches and replaces text in the **content** of your data (literal or regex), o
 | Replacement | Text (regex groups like `$1` allowed) |
 | Mode | Line by line, or the entire text |
 
-## ⚙️ Under the hood (NiFi 2)
+## ⚙️ Under the hood
 
 `ReplaceText`.
-
-## 🔄 NiFi 2 impact for you
-
-✅ **None.** This building block behaves the same after the move to NiFi 2.
 
 ⬅️ Back to [E2E home](../README.md)

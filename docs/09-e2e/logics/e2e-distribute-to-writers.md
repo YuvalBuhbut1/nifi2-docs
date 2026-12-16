@@ -21,12 +21,8 @@ Spreads your data between **several writers** (destinations), for example 3 HTTP
 | Strategy | Round robin, next available, or primary/overflow |
 | Weights (optional) | Give a writer a bigger share |
 
-## ⚙️ Under the hood (NiFi 2)
+## ⚙️ Under the hood
 
 `DistributeLoad` (round robin / next available / overflow) in front of the writers. See [Distributing load between targets](../../07-logics/distributing-load-between-targets.md).
-
-## 🔄 NiFi 2 impact for you
-
-✅ **None.** This building block behaves the same after the move to NiFi 2.
 
 ⬅️ Back to [E2E home](../README.md)

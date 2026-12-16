@@ -20,12 +20,12 @@ Consumes messages from an **IBM MQ** queue.
 | Queue | Queue name |
 | Credentials / TLS | Provided through the E2E request process |
 
-## ⚙️ Under the hood (NiFi 2)
+## ⚙️ Under the hood
 
 `ConsumeJMS` + `JMSConnectionFactoryProvider` with the IBM MQ **Jakarta** client. See [Read from IBM MQ](../../08-flows/readers/read-from-ibm-mq.md).
 
-## 🔄 NiFi 2 impact for you
+## 💡 Good to know
 
-⚠️ NiFi 2 needs the IBM MQ **9.3+ Jakarta** client. We handle the client; if your **queue manager** is older than 9.x, let us know so we can test compatibility before the migration.
+⚠️ We connect with the IBM MQ **9.3+ Jakarta** client. If your **queue manager** is older than 9.x, let us know so we can test compatibility first.
 
 ⬅️ Back to [E2E home](../README.md)

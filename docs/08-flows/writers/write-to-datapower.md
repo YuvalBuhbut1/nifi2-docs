@@ -47,10 +47,9 @@ If the service expects SOAP, wrap your XML with `ReplaceText` (Replacement Strat
 </soapenv:Envelope>
 ```
 
-## 🔄 Coming from NiFi 1?
+## 💡 Good to know
 
-- `PostHTTP` ➡️ `InvokeHTTP` with `HTTP Method` = `POST`.
-- Proxy settings ➡️ `Proxy Configuration Service`.
+- Going through a proxy? Configure it once in a `Proxy Configuration Service` and select it on `InvokeHTTP`.
 
 ## 🧯 Troubleshooting
 

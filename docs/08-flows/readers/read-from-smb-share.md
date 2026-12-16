@@ -56,10 +56,10 @@ flowchart LR
 
 `filename`, `path`, `shortName`, `size`, `lastModifiedTime`, `creationTime`, `serviceLocation`…
 
-## 🔄 Coming from NiFi 1?
+## 💡 Good to know
 
-- `ListSmb` / `FetchSmb` and `SmbjClientProviderService` are the recommended way (introduced late in NiFi 1).
-- `GetSmbFile` / `PutSmbFile` can also use the shared client service (`Connection Configuration Strategy` = `Controller Service`).
+- `ListSmb` + `FetchSmb` with a shared `SmbjClientProviderService` is the recommended pattern: it spreads the work across the cluster and keeps the credentials in one place.
+- `GetSmbFile` / `PutSmbFile` can use the same shared service (`Connection Configuration Strategy` = `Controller Service`).
 
 ## 🧯 Troubleshooting
 

@@ -40,11 +40,11 @@ See [Read from SQL DB ➡️ DBCPConnectionPool](../readers/read-from-sql-db.md#
 | Insert, skip if exists | `INSERT_IGNORE` |
 | Mixed per record | `Use Record Path` + `Statement Type Record Path` = `/op` |
 
-## 🔄 Coming from NiFi 1?
+## 💡 Good to know
 
-- Prefer `PutDatabaseRecord` over `ConvertJSONToSQL` + `PutSQL` (much faster).
-- 💡 `Database Dialect Service` can be used instead of `Database Type`.
-- 💡 `Column Name Translation Strategy` gives finer control when `Translate Field Names` = `true`.
+- Prefer `PutDatabaseRecord` over `ConvertJSONToSQL` + `PutSQL`: one processor, whole batches, much faster.
+- `Database Dialect Service` can be used instead of `Database Type`.
+- `Column Name Translation Strategy` gives finer control when `Translate Field Names` = `true`.
 
 ## 🧯 Troubleshooting
 

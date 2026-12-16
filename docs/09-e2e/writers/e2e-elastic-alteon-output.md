@@ -21,12 +21,8 @@ Indexes data into **Elasticsearch** through the organization's **Alteon** load b
 | Operation | index / create (data streams) |
 | Document ID field (optional) | For idempotent writes |
 
-## ⚙️ Under the hood (NiFi 2)
+## ⚙️ Under the hood
 
 `PutElasticsearchJson` / `PutElasticsearchRecord` with `ElasticSearchClientServiceImpl` pointed at the Alteon VIP. See [Write to Elastic](../../08-flows/writers/write-to-elastic.md).
-
-## 🔄 NiFi 2 impact for you
-
-✅ No change for you. Behind the scenes `PutElasticsearchHttp` was replaced by `PutElasticsearchJson`/`Record`.
 
 ⬅️ Back to [E2E home](../README.md)

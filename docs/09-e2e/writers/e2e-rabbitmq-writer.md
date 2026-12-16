@@ -20,12 +20,8 @@ Publishes messages to a **RabbitMQ** exchange.
 | Exchange & routing key | e.g. `orders.x` / `order.new` |
 | Delivery guarantee | At most once / at least once |
 
-## ⚙️ Under the hood (NiFi 2)
+## ⚙️ Under the hood
 
 `PublishAMQP`. See [Write to RabbitMQ](../../08-flows/writers/write-to-rabbitmq.md).
-
-## 🔄 NiFi 2 impact for you
-
-✅ **None.** This building block behaves the same after the move to NiFi 2.
 
 ⬅️ Back to [E2E home](../README.md)

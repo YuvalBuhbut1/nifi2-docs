@@ -10,7 +10,7 @@ flowchart LR
     PC -->|s3.bucket| G1
 ```
 
-They're the NiFi 2 replacement for variables (see [Variables ➡️ Parameters](../01-migration/variables-to-parameters.md)).
+They're the way to keep environment‑specific values (hosts, topics, credentials) **out of your flow**, so the same flow runs on DEV and PROD.
 
 ## 🆕 Creating a context
 

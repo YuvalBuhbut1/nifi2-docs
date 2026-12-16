@@ -57,9 +57,10 @@ With `RECORD`, `Output Strategy` = `USE_WRAPPER` gives you each record as `{key,
 - Run on **all nodes**; `Concurrent Tasks` ≤ number of partitions ÷ number of nodes.
 - Partitions are the unit of parallelism: 6 partitions = at most 6 active consumers in the group.
 
-## 🔄 Coming from NiFi 1?
+## 💡 Good to know
 
-`ConsumeKafka_2_6` / `ConsumeKafkaRecord_2_6` are gone. Keep the same **Group ID** to continue from your offsets. Full mapping: [Kafka migration](../../01-migration/kafka-migration.md).
+- The **Group ID** decides where you continue reading from. Keep it the same when you rebuild or move a flow, and you continue from the last committed offset.
+- Two flows with the same Group ID **share** the topic's partitions, they don't each get a copy. Want a second copy of the data? Use a different Group ID.
 
 ## 🧯 Troubleshooting
 

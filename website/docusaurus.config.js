@@ -6,7 +6,7 @@ import {themes as prismThemes} from 'prism-react-renderer';
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'NiFi 2 Docs',
-  tagline: 'Build, run and migrate your data flows on Apache NiFi 2 💧',
+  tagline: 'Build and run your data flows on Apache NiFi 2 💧',
   favicon: 'img/logo.svg',
 
   // Set SITE_URL / BASE_URL in CI (for example GitLab Pages) to where the site is served.
@@ -65,7 +65,7 @@ const config = {
         logo: {alt: 'NiFi 2 Docs', src: 'img/logo.svg'},
         items: [
           {type: 'doc', docId: 'start-here/welcome', label: '🏁 Start here', position: 'left'},
-          {type: 'doc', docId: 'migration/README', label: '🔄 Migration', position: 'left'},
+          {type: 'doc', docId: 'building-flows/README', label: '🛠️ Building flows', position: 'left'},
           {type: 'doc', docId: 'cheat-sheet/README', label: '🧰 Cheat Sheet', position: 'left'},
           {type: 'doc', docId: 'more/nifi-faq', label: '❓ FAQ', position: 'left'},
         ],

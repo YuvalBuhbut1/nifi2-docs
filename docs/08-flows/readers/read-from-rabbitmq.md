@@ -34,9 +34,8 @@ flowchart LR
 - Runs on all nodes; RabbitMQ distributes messages between consumers ✅.
 - Use **quorum queues** on the RabbitMQ side for durability.
 
-## 🔄 Coming from NiFi 1?
+## 💡 Good to know
 
-`ConsumeAMQP` works the same way in NiFi 2, so most flows need no change ✅. Properties worth a look if you came from an older NiFi 1 version:
 - `Brokers`: list several brokers for failover.
 - `Header Output Format` = `FlowFile Attributes`: each header in its own attribute, instead of one comma‑separated string.
 - `Max Inbound Message Body Size`: protects NiFi from huge messages.

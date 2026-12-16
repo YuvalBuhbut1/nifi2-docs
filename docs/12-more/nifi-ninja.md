@@ -30,9 +30,9 @@ Tips and tricks for people who already know NiFi and want to build **faster, cle
 - 📥 **Download Flow Definition** to share a quick example with a colleague.
 - 🧪 Keep a personal **sandbox** process group for experiments (and stop it when done 😉).
 
-## 🆕 NiFi 2 superpowers
+## 🦸 Superpowers
 
-- 🐍 **Python processors** for anything pip can do. [How](../01-migration/scripting-migration.md#-option-2-native-python-processor)
+- 🐍 **Python processors** for anything pip can do. [How](../01-building-flows/python-processors.md)
 - 🗂️ **Git branches + merge requests** for flows. [Methodology](../03-version-control/working-methodology.md)
 - ⚡ **Stateless process groups**: run a group as one transaction, all‑or‑nothing (process group ➡️ Configure ➡️ Execution Engine = `Stateless`).
 - 🧪 **Flow Analysis Rules** to enforce team conventions automatically.

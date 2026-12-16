@@ -46,3 +46,35 @@ In the processor's **Relationships** tab:
 Auto‑terminating `failure` means **silently losing data** 😱. At least route it to a `LogMessage` / `LogAttribute`, or better, to a retry and error‑handling path (see [Retry attempts](../07-logics/retry-attempts.md)).
 
 `original` is usually safe to auto‑terminate once you've verified the outputs.
+
+## 🧱 Patterns you'll use again and again
+
+### 1. One error handler for many processors
+
+Send the `failure` of every writer to a [funnel](../01-building-flows/process-groups-and-ports.md#-funnels), then into one error‑handling path:
+
+```mermaid
+flowchart LR
+    A[PutS3Object] -->|failure| F((🔻))
+    B[PutElasticsearchJson] -->|failure| F
+    C[PublishKafka] -->|failure| F
+    F --> U[UpdateAttribute<br/>error.step = ...] --> L[LogMessage error] --> P[Park for retry]
+```
+
+### 2. Send the same data to two places
+
+Connect `success` to **two** connections. Each target gets its own copy, and a slow target doesn't block the other one (until its queue hits back pressure).
+
+```mermaid
+flowchart LR
+    C[ConvertRecord] -->|success| S[PutS3Object]
+    C -->|success| K[PublishKafka]
+```
+
+### 3. Keep the original after a transformation
+
+Processors such as `InvokeHTTP`, `SplitRecord` and `MergeContent` emit both the **result** and the **original**. Route `original` to an archive (or auto‑terminate it once you trust the flow) and the result onward.
+
+## 🔍 Which relationship did my FlowFile take?
+
+Open [Data Provenance](data-provenance.md) for the processor: the `ROUTE` and `SEND` events show the relationship each FlowFile was sent to, and **Show Lineage** draws the whole path 🌳.

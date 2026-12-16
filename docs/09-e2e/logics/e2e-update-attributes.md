@@ -20,12 +20,8 @@ Adds or sets **attributes** (metadata) with fixed values or expressions, e.g. a 
 | Attribute name | e.g. `target.folder` |
 | Value | e.g. `orders/${now():format('yyyy/MM/dd')}` |
 
-## ⚙️ Under the hood (NiFi 2)
+## ⚙️ Under the hood
 
 `UpdateAttribute`.
-
-## 🔄 NiFi 2 impact for you
-
-✅ **None.** This building block behaves the same after the move to NiFi 2.
 
 ⬅️ Back to [E2E home](../README.md)

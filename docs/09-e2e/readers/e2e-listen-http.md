@@ -20,12 +20,12 @@ Exposes an **HTTP(S) endpoint** your system can POST data to.
 | Client certificate(s) | Which client certs may send (mTLS) |
 | Headers to keep (optional) | e.g. `X-Request-Id` |
 
-## ⚙️ Under the hood (NiFi 2)
+## ⚙️ Under the hood
 
 `ListenHTTP` (or `HandleHttpRequest`/`HandleHttpResponse`). See [Listen to HTTP](../../08-flows/readers/listen-to-http.md).
 
-## 🔄 NiFi 2 impact for you
+## 💡 Good to know
 
-⚠️ The built‑in "max data per second" limit of `ListenHTTP` no longer exists in NiFi 2. If your endpoint had a rate limit, we enforce it with `ControlRate` instead; nothing changes on your side.
+💡 Need a rate limit on your endpoint? We enforce it with `ControlRate` right after the listener. Just tell us the limit in your request.
 
 ⬅️ Back to [E2E home](../README.md)

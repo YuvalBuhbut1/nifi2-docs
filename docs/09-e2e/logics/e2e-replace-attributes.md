@@ -20,12 +20,8 @@ Replaces values of **attributes** (metadata), using text or regular expressions.
 | Attribute | Which attribute to change |
 | New value | Text or an Expression Language value, e.g. `${filename:replace(' ', '_')}` |
 
-## ⚙️ Under the hood (NiFi 2)
+## ⚙️ Under the hood
 
 `UpdateAttribute` with Expression Language. See [Expression Language](../../02-nifi-basics/expression-language.md).
-
-## 🔄 NiFi 2 impact for you
-
-✅ **None.** This building block behaves the same after the move to NiFi 2.
 
 ⬅️ Back to [E2E home](../README.md)

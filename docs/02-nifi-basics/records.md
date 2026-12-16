@@ -90,6 +90,6 @@ toUpperCase(/customer/name)
 format(/created, "yyyy-MM-dd")
 ```
 
-> ⚠️ **NiFi 2.10+:** `format()` and `toString()` return a **STRING**, `toDate()` returns a **TIMESTAMP**, `toBytes()` returns an **ARRAY[BYTE]**. If your flow checked these field types, re‑test it.
+> 💡 Return types: `format()` and `toString()` return a **STRING**, `toDate()` returns a **TIMESTAMP**, `toBytes()` returns an **ARRAY[BYTE]**.
 
 💡 Tip: if a processor name ends with `Record`, it's record‑aware. Prefer it over the split/merge approach whenever you can.

@@ -2,10 +2,9 @@
 
 Welcome! 👋 This is the home of our customer documentation for **Apache NiFi 2**, written by team **Sierra** (Data in Motion).
 
-Here you'll find explanations of complex NiFi concepts, step‑by‑step guides for common flows, troubleshooting tips, and everything you need to **move your flows from NiFi 1 to NiFi 2** 🚀.
+Here you'll find detailed explanations of NiFi concepts, step‑by‑step guides for **building your own flows**, ready recipes for common systems, and troubleshooting tips 🚀.
 
-> 🧭 **New to NiFi?** Start with [NiFi for Dummies](docs/12-more/nifi-for-dummies.md).
-> 🔄 **Migrating from NiFi 1?** Go straight to the [Migration Guide](docs/01-migration/README.md).
+> 🧭 **New to NiFi?** Start with [NiFi for Dummies](docs/12-more/nifi-for-dummies.md), then build [your first flow](docs/01-building-flows/your-first-flow.md).
 > 🆘 **Something is broken?** Jump to the [Cheat Sheet](docs/06-cheat-sheet/README.md) or see [when to contact whom](docs/00-start-here/when-to-contact-whom.md).
 
 🌐 **Prefer a website?** The same docs are built into a searchable Docusaurus site, see [website/README.md](website/README.md).
@@ -19,21 +18,15 @@ All examples and screenshots were taken on **Apache NiFi 2.13.0** (the current r
 ### 🏁 Start here
 - [Welcome to the NiFi 2 docs](docs/00-start-here/welcome.md)
 - [When to contact whom](docs/00-start-here/when-to-contact-whom.md)
-- [What's new in NiFi 2](docs/00-start-here/whats-new-in-nifi-2.md)
-- [A tour of the new NiFi 2 UI](docs/00-start-here/nifi-2-ui-tour.md)
+- [A tour of the NiFi 2 UI](docs/00-start-here/nifi-2-ui-tour.md)
 
-### 🔄 Migration from NiFi 1 to NiFi 2
-- [Migration guide: overview and roadmap](docs/01-migration/README.md)
-- [Requirements before migration](docs/01-migration/requirements-before-migration.md)
-- [NaaS environment migration, step by step](docs/01-migration/naas-environment-migration.md)
-- [Flow migration checklist](docs/01-migration/flow-migration-checklist.md)
-- [Deprecated & removed components (and what replaces them)](docs/01-migration/deprecated-components.md)
-- [Deprecated & removed features](docs/01-migration/deprecated-features.md)
-- [Templates ➡️ Flow Definitions](docs/01-migration/templates-to-flow-definitions.md)
-- [Variables ➡️ Parameter Contexts](docs/01-migration/variables-to-parameters.md)
-- [Scripts: Jython / JavaScript ➡️ Groovy or Python processors](docs/01-migration/scripting-migration.md)
-- [Kafka migration](docs/01-migration/kafka-migration.md)
-- [NiFi 2.x release notes highlights](docs/01-migration/nifi-2-release-notes-highlights.md)
+### 🛠️ Building flows
+- [Building flows in NiFi 2 (overview)](docs/01-building-flows/README.md)
+- [Your first flow, step by step](docs/01-building-flows/your-first-flow.md)
+- [Configuring processors](docs/01-building-flows/configuring-processors.md)
+- [Connections and queues](docs/01-building-flows/connections-and-queues.md)
+- [Process groups, ports and funnels](docs/01-building-flows/process-groups-and-ports.md)
+- [Python processors](docs/01-building-flows/python-processors.md)
 
 ### 🧱 NiFi Basics
 - [Attributes](docs/02-nifi-basics/attributes.md)
@@ -52,7 +45,7 @@ All examples and screenshots were taken on **Apache NiFi 2.13.0** (the current r
 - [Connect your NaaS to a GitLab repo](docs/03-version-control/connect-naas-to-gitlab.md)
 - [Working methodology](docs/03-version-control/working-methodology.md)
 - [GitLab CI templates reference](docs/03-version-control/gitlab-ci-templates.md)
-- [NiFi Registry (legacy)](docs/03-version-control/nifi-registry-legacy.md)
+- [Flow definitions: download and upload](docs/03-version-control/flow-definitions.md)
 
 ### 📈 Monitoring
 - [What is a Bulletin?](docs/04-monitoring/what-is-a-bulletin.md)
@@ -86,21 +79,20 @@ All examples and screenshots were taken on **Apache NiFi 2.13.0** (the current r
 
 ### 🔁 Everything to Everything (E2E)
 - [E2E home](docs/09-e2e/README.md) · [Logics](docs/09-e2e/logics/README.md) · [Readers](docs/09-e2e/readers/README.md) · [Writers](docs/09-e2e/writers/README.md)
-- [E2E terms of use](docs/09-e2e/e2e-terms-of-use.md) · [Migrate E2E to NaaS](docs/09-e2e/migrate-e2e-to-naas.md) · [E2E and NiFi 2](docs/09-e2e/e2e-and-nifi-2.md)
+- [E2E terms of use](docs/09-e2e/e2e-terms-of-use.md) · [Migrate E2E to NaaS](docs/09-e2e/migrate-e2e-to-naas.md)
 
 ### ☁️ NaaS (NiFi as a Service)
 - [What is NaaS?](docs/10-naas/what-is-naas.md)
 - [Add a GitLab registry: operation guide](docs/10-naas/add-gitlab-registry-operation-guide.md)
 - [NaaS terms of use](docs/10-naas/naas-terms-of-use.md)
 - [NAR plugins](docs/10-naas/nar-plugins.md)
-- [NiFi Registry bucket (legacy)](docs/10-naas/nifi-registry-bucket.md)
-- [Upgrade your environment](docs/10-naas/upgrade-your-environment.md)
 
 ### 🧩 Extensions & more
 - [NiFi Auto Login](docs/11-extensions/nifi-auto-login.md)
 - [NiFi for Dummies](docs/12-more/nifi-for-dummies.md)
 - [NiFi Ninja 🥷](docs/12-more/nifi-ninja.md)
 - [NiFi FAQ](docs/12-more/nifi-faq.md)
+- [Migrating from NiFi 1 (coming soon)](docs/12-more/migrating-from-nifi-1.md)
 
 ---
 

@@ -65,18 +65,10 @@ The table must **already exist** with a schema that matches your records (field 
 - 🎯 Run `PutIcebergRecord` with **1 concurrent task** per table to reduce commit conflicts.
 - 🧾 Use an **Avro schema** in the reader (`Schema Text`) so types match the table exactly (e.g. `timestamp-millis`, `decimal`).
 
-## 🔄 Coming from NiFi 1? ⚠️
+## 💡 Good to know ⚠️
 
-The NiFi 1 `PutIceberg` processor (with **Hive / Hadoop catalogs** and Hadoop configuration files) is **gone**. In NiFi 2:
-
-| NiFi 1 | NiFi 2 |
-|---|---|
-| `PutIceberg` | `PutIcebergRecord` |
-| `HiveCatalogService` / `HadoopCatalogService` | `RESTIcebergCatalog` (REST catalog only) |
-| Hadoop config files + S3A properties | `S3IcebergFileIOProvider` (also ADLS / GCS providers) |
-| `File Format` property | `Iceberg Writer` service (`ParquetIcebergWriter`) |
-
-If your tables are registered in a **Hive Metastore**, you need a REST catalog in front of them (many catalogs offer one). Talk to us before migrating 💬.
+- NiFi talks to Iceberg through a **REST catalog** (`RESTIcebergCatalog`). If your tables are registered in a **Hive Metastore**, you need a REST catalog in front of them (many catalogs offer one). Talk to us first 💬.
+- Storage is reached through a File IO provider: `S3IcebergFileIOProvider` (ADLS and GCS providers exist too).
 
 ## 🧯 Troubleshooting
 

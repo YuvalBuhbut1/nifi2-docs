@@ -16,4 +16,3 @@ Ready‑made recipes for the things almost every flow needs. Each page has the *
 | 📝 [Write logs](write-logs.md) | Log what's going on in your flow |
 | 🗜️ [Zip / Compress](zip-compress.md) | Compress, decompress, zip, unzip |
 
-> 💡 The NiFi 1 docs had both "Limiting Rates" and "Rate Limiting", and both "Distributing Load Between Targets" and "distribution between several targets". In NiFi 2 each pair is merged into one page.

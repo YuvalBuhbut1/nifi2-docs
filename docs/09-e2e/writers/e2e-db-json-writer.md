@@ -21,12 +21,8 @@ Writes JSON data into a **relational database table** (insert / update / upsert)
 | Operation | Insert / update / upsert / delete |
 | Key columns | For update / upsert |
 
-## ⚙️ Under the hood (NiFi 2)
+## ⚙️ Under the hood
 
 `PutDatabaseRecord` with a JSON record reader and `DBCPConnectionPool`. See [Write to SQL DB](../../08-flows/writers/write-to-sql-db.md).
-
-## 🔄 NiFi 2 impact for you
-
-✅ **None.** This building block behaves the same after the move to NiFi 2.
 
 ⬅️ Back to [E2E home](../README.md)

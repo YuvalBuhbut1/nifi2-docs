@@ -53,10 +53,10 @@ S3 has no "move". To avoid re‑processing:
 
 `s3.bucket`, `filename` (the key), `s3.etag`, `s3.lastModified`, `s3.length`, `s3.storeClass`, `s3.version`, `s3.region`…
 
-## 🔄 Coming from NiFi 1?
+## 💡 Good to know
 
-- Credentials only via `AWSCredentialsProviderControllerService` (processor‑level access key properties are gone).
-- 💡 Handy helpers: `CopyS3Object`, `GetS3ObjectMetadata`, `GetS3ObjectTags`, `TagS3Object`.
+- Credentials are configured only through `AWSCredentialsProviderControllerService`.
+- Handy helpers: `CopyS3Object`, `GetS3ObjectMetadata`, `GetS3ObjectTags`, `TagS3Object`.
 
 ## 🧯 Troubleshooting
 

@@ -7,7 +7,7 @@ Thanks for helping make these docs better! 💙
 - **English**, friendly, short sentences. Talk to the reader as "you".
 - Emojis are welcome as signposts (✅ ⚠️ 💡 🔧), not as decoration on every line.
 - Every guide should answer: *what is it, when do I use it, how do I do it step by step, what goes wrong*.
-- If a page has a NiFi 1 equivalent, add a **"🔄 Coming from NiFi 1?"** section.
+- End recipe pages with a **"💡 Good to know"** section for gotchas.
 - Use real NiFi 2 property names exactly as they appear in the UI.
 - Diagrams: use ` ```mermaid ` blocks so they render in GitLab/GitHub.
 
@@ -37,4 +37,4 @@ grep -rn "SCREENSHOT-NEEDED" docs
 
 ## 🎯 Version
 
-The docs target **Apache NiFi 2.13**. When we upgrade NaaS, review [nifi-2-release-notes-highlights.md](docs/01-migration/nifi-2-release-notes-highlights.md) and [deprecated-components.md](docs/01-migration/deprecated-components.md) first.
+The docs target **Apache NiFi 2.13**. When we upgrade NaaS, re‑check property names and screenshots against the new version.

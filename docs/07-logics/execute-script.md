@@ -2,7 +2,7 @@
 
 When no standard processor does what you need, run your own code 🧑‍💻. In NiFi 2 your options are **Groovy** (`ExecuteScript` / `ExecuteGroovyScript`) or a native **Python processor**.
 
-> ⚠️ **Coming from NiFi 1?** Jython, JavaScript, Lua and Ruby are gone. See [Scripting migration](../01-migration/scripting-migration.md).
+> 💡 In NiFi 2, `ExecuteScript` supports **Groovy** (recommended) and **Clojure**. For bigger logic, write a real [Python processor](../01-building-flows/python-processors.md) 🐍.
 
 > 💡 **Before scripting, check:** `UpdateRecord`, `QueryRecord`, `JoltTransformJSON`, `EvaluateJsonPath`, `ReplaceText`, Expression Language. They're faster and easier to maintain.
 
@@ -67,7 +67,7 @@ def prefix = prefix.evaluateAttributeExpressions(ff).value
 
 ## 🐍 Python processors
 
-For real Python (with pip packages) write a **Python processor** instead. See the full example in [Scripting migration ➡️ Python](../01-migration/scripting-migration.md#-option-2-native-python-processor).
+For real Python (with pip packages) write a **Python processor** instead. See [Python processors](../01-building-flows/python-processors.md).
 
 ## ✅ Good practices
 

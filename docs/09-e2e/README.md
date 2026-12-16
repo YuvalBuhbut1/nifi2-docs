@@ -28,10 +28,6 @@ flowchart LR
 
 Please read the [E2E terms of use](e2e-terms-of-use.md) 🙏.
 
-## 🆙 E2E and NiFi 2
-
-The central E2E environments are moving to NiFi 2. For you, **almost nothing changes** 🎉. Details: [E2E and NiFi 2](e2e-and-nifi-2.md).
-
 ## 🤔 Outgrowing E2E?
 
 Need custom logic, your own scripts, or full control? Consider a dedicated NiFi cluster: [Migrate E2E to NaaS](migrate-e2e-to-naas.md).

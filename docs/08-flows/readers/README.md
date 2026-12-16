@@ -1,6 +1,6 @@
 # 📥 Readers: getting data into NiFi
 
-Step‑by‑step recipes for reading from the systems our customers use most. Every recipe was checked against **NiFi 2.13** component properties ✅, and has a **"Coming from NiFi 1?"** section 🔄.
+Step‑by‑step recipes for reading from the systems our customers use most. Every recipe was checked against **NiFi 2.13** component properties ✅ and ends with a **"Good to know"** section 💡.
 
 | Source | Recipe | Main processors |
 |---|---|---|
@@ -14,4 +14,3 @@ Step‑by‑step recipes for reading from the systems our customers use most. Ev
 | 📁 Windows share (SMB) | [Read from SMB share](read-from-smb-share.md) | `ListSmb`, `FetchSmb` |
 | 📬 IBM MQ | [Read from IBM MQ](read-from-ibm-mq.md) | `ConsumeJMS` + `JMSConnectionFactoryProvider` |
 
-> 💡 The NiFi 1 docs had separate pages for "Read From WMQ" and "Read From WMQ In NiFi 2". In this repo there's one page for NiFi 2, with a migration section.

@@ -25,7 +25,7 @@ flowchart LR
 
 1. **Request a NaaS environment** <!-- TODO(sierra): link the request form. -->
 2. **Get your flow**: we can hand over your E2E flow as a **Flow Definition** or commit it to your GitLab project.
-3. **Import it** on your NaaS: drag **Import from Registry** or upload the flow definition ([how](../01-migration/templates-to-flow-definitions.md#-step-2-on-nifi-2-use-a-flow-definition)).
+3. **Import it** on your NaaS: drag **Import from Registry** or upload the flow definition ([how](../03-version-control/flow-definitions.md#-upload-a-flow-definition)).
 4. **Fill in credentials** (sensitive parameters are never exported) and enable controller services.
 5. **Test** with sample data.
 6. **Cut over**: stop the E2E reader (we do it), start yours. For Kafka, use the **same consumer group** to continue from the same offsets; for queues/shares make sure only one side consumes.

@@ -50,12 +50,11 @@ curl -X PUT .../nifi-api/processors/$ID/run-status \
 
 If you get **409 Conflict**, someone changed it in the meantime: read again and retry.
 
-## 🔄 NiFi 1 ➡️ NiFi 2 API changes
+## 💡 Handy endpoints
 
-- ❌ `/templates` and `/process-groups/{id}/templates/*` are gone.
-- ❌ `/process-groups/{id}/variable-registry` is gone.
-- 💡 Upload a flow definition as a new process group: `POST /process-groups/{id}/process-groups/upload`.
-- 💡 Git registry clients (GitLab, GitHub...) are managed under `/controller/registry-clients`.
-- ⚠️ Since **2.7.0**, many **property names** changed. Scripts that set properties by name must use the new names (check them in the UI or with `GET /processors/{id}`).
+- Upload a flow definition as a new process group: `POST /process-groups/{id}/process-groups/upload`.
+- Download a group as a flow definition: `GET /process-groups/{id}/download`.
+- Git registry clients (GitLab, GitHub...) are managed under `/controller/registry-clients`.
+- Property names in API calls must match the names shown in the UI exactly (check them with `GET /processors/{id}`).
 
 💡 Prefer **GitLab version control + CI** over hand‑written API scripts for deployments. See [GitLab CI templates](../03-version-control/gitlab-ci-templates.md).

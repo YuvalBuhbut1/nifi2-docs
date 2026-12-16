@@ -1,6 +1,6 @@
 # 🤖 GitLab CI templates reference
 
-Since your flows live in GitLab as JSON, you can run **CI pipelines** on them: validate, check NiFi 2 compatibility, and even deploy 🚀.
+Since your flows live in GitLab as JSON, you can run **CI pipelines** on them: validate them, enforce your team's rules, and even deploy 🚀.
 
 <!-- TODO(sierra): replace with the team's real shared CI templates (include paths, variables, runner tags) from the NiFi 1 "GitLab CI Templates Reference" page. The jobs below are working examples that customers can use today. -->
 
@@ -17,34 +17,45 @@ variables:
   FLOWS_PATH: "flows"
 ```
 
-## ✅ Example job: NiFi 2 compatibility check
+## ✅ Example job: flow lint
 
-This job fails the pipeline if any flow uses a component that was **removed in NiFi 2** 🛑. Great to run before your migration!
+This job checks every flow in the repo against a few **good‑practice rules** and fails the merge request if one is broken 🛑:
+
+| Rule | Why |
+|---|---|
+| ❌ No processor auto‑terminates `failure` | Failed data would silently disappear |
+| ⚠️ Processors have a real name, not their type (`Extract order id`, not `EvaluateJsonPath`) | Readable bulletins, provenance and metrics |
+| ⚠️ The top process group uses a parameter context | No hard‑coded environment values |
 
 ```yaml
-nifi2-compat-check:
+flow-lint:
   stage: test
   image: alpine:3.20
   before_script:
     - apk add --no-cache jq
   script:
     - |
-      REMOVED='GetHTTP|PostHTTP|GetJMSQueue|GetJMSTopic|PutJMS|ConsumeKafka_[0-9_]+|ConsumeKafkaRecord_[0-9_]+|PublishKafka_[0-9_]+|PublishKafkaRecord_[0-9_]+|PutElasticsearchHttp|PutElasticsearchHttpRecord|FetchElasticsearchHttp|QueryElasticsearchHttp|ScrollElasticsearchHttp|Base64EncodeContent|HashContent|HashAttribute|PutHiveQL|SelectHiveQL|PutHive3Streaming|PutIceberg$|DistributedMapCacheClientService|DistributedMapCacheServer'
       FAIL=0
       for f in $(find "${FLOWS_PATH:-flows}" -name '*.json'); do
-        HITS=$(jq -r '.. | objects | select(has("type") and has("bundle")) | .type' "$f" \
-               | sed 's/.*\.//' | grep -E "^(${REMOVED})$" | sort -u || true)
-        if [ -n "$HITS" ]; then echo "❌ $f uses removed components: $HITS"; FAIL=1; fi
-        if grep -q '"Script Engine" *: *"\(python\|ECMAScript\|lua\|ruby\)"' "$f"; then
-          echo "❌ $f uses a removed script engine"; FAIL=1; fi
-        if jq -e '.. | objects | select(has("variables")) | .variables | length > 0' "$f" >/dev/null 2>&1; then
-          echo "⚠️ $f still has variables"; FAIL=1; fi
+        # 1. failure must never be auto-terminated
+        HITS=$(jq -r '.. | objects | select(has("autoTerminatedRelationships") and has("type"))
+                      | select(.autoTerminatedRelationships | index("failure")) | .name' "$f")
+        if [ -n "$HITS" ]; then echo "❌ $f auto-terminates 'failure' on: $HITS"; FAIL=1; fi
+        # 2. processors should have a meaningful name, not their type
+        UNNAMED=$(jq -r '.. | objects | select(.componentType? == "PROCESSOR")
+                         | select(.name == (.type | split(".") | last)) | .name' "$f")
+        if [ -n "$UNNAMED" ]; then echo "⚠️ $f has processors still named after their type: $UNNAMED"; FAIL=1; fi
+        # 3. the top group should use a parameter context
+        if [ "$(jq -r '.flowContents.parameterContextName // ""' "$f")" = "" ]; then
+          echo "⚠️ $f has no parameter context on its top group"; FAIL=1; fi
       done
-      [ $FAIL -eq 0 ] && echo "✅ All flows look NiFi 2 compatible"
+      [ $FAIL -eq 0 ] && echo "✅ All flows passed the lint"
       exit $FAIL
   rules:
     - changes: ["flows/**/*.json"]
 ```
+
+✅ Tested against real NiFi 2.13 flow definitions. Add your own rules the same way: a `jq` query over the flow JSON.
 
 ## ✅ Example job: valid JSON
 

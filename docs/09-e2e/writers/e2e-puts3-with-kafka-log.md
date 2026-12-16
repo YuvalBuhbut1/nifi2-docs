@@ -20,12 +20,8 @@ Writes each item to **S3**, then publishes a **Kafka event** (log) pointing to t
 | Kafka cluster & topic | Where to publish the event |
 | Event format | Which fields the event contains |
 
-## ⚙️ Under the hood (NiFi 2)
+## ⚙️ Under the hood
 
 `PutS3Object` ➡️ `ReplaceText` (build the event) ➡️ `PublishKafka`. See [Write to Kafka‑S3](../../08-flows/writers/write-to-kafka-s3.md).
-
-## 🔄 NiFi 2 impact for you
-
-✅ **None.** This building block behaves the same after the move to NiFi 2.
 
 ⬅️ Back to [E2E home](../README.md)

@@ -20,12 +20,12 @@ Reads values from your **XML** messages (with XPath) into metadata (attributes).
 | Attribute name | e.g. `doc.type` |
 | XPath | e.g. `/order/@type` or `/order/status/text()` |
 
-## ⚙️ Under the hood (NiFi 2)
+## ⚙️ Under the hood
 
 `EvaluateXPath` with `Destination` = `flowfile-attribute`, `Return Type` = `string`.
 
-## 🔄 NiFi 2 impact for you
+## 💡 Good to know
 
-⚠️ **Check for DTDs.** NiFi 2 does not allow DTDs by default (`Allow DTD` = `false`), to protect against XML attacks. If your XML includes a `<!DOCTYPE ...>`, tell us before the migration.
+⚠️ **Check for DTDs.** DTDs are not allowed by default (`Allow DTD` = `false`), to protect against XML attacks. If your XML includes a `<!DOCTYPE ...>`, tell us when you open the request.
 
 ⬅️ Back to [E2E home](../README.md)

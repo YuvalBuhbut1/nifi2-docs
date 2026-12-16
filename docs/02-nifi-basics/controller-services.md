@@ -44,7 +44,7 @@ There are also **Management Controller Services** (☰ ➡️ Controller Setting
 | `JsonRecordSetWriter`, `CSVRecordSetWriter`, `AvroRecordSetWriter` | Writing records |
 | `DBCPConnectionPool` | JDBC databases |
 | `StandardSSLContextService` | TLS certificates ([guide](../06-cheat-sheet/nifi-and-tls-certificates.md)) |
-| `Kafka3ConnectionService` | Kafka ([guide](../01-migration/kafka-migration.md)) |
+| `Kafka3ConnectionService` | Kafka ([guide](../08-flows/readers/read-from-kafka.md)) |
 | `JMSConnectionFactoryProvider` | IBM MQ / JMS |
 | `ElasticSearchClientServiceImpl` | Elasticsearch |
 | `MongoDBControllerService` | MongoDB |

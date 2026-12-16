@@ -37,10 +37,10 @@ Example event on the topic:
 
 The FlowFile's **content is replaced** with the object, and all attributes from the event are kept ✅.
 
-## 🔄 Coming from NiFi 1?
+## 💡 Good to know
 
-- Kafka: see [Kafka migration](../../01-migration/kafka-migration.md).
-- S3: AWS credentials are configured only through the `AWSCredentialsProviderControllerService`: the processors no longer have their own Access Key / Secret Key properties.
+- AWS credentials are always configured through the `AWSCredentialsProviderControllerService`, never on the processor itself. One service can be shared by every S3 processor in the group.
+- More Kafka details: [Read from Kafka](read-from-kafka.md).
 
 ## 🧯 Troubleshooting
 

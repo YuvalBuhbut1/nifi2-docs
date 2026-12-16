@@ -21,12 +21,12 @@ Puts messages on an **IBM MQ** queue.
 | Message type | Text or bytes |
 | Non‑JMS consumer? | We can drop the JMS (RFH2) header |
 
-## ⚙️ Under the hood (NiFi 2)
+## ⚙️ Under the hood
 
 `PublishJMS` + `JMSConnectionFactoryProvider` with the IBM MQ **Jakarta** client. See [Write to IBM MQ](../../08-flows/writers/write-to-ibm-mq.md).
 
-## 🔄 NiFi 2 impact for you
+## 💡 Good to know
 
-⚠️ Same as the WMQ reader: tell us if your queue manager is older than 9.x.
+⚠️ We connect with the IBM MQ **9.3+ Jakarta** client. If your **queue manager** is older than 9.x, let us know so we can test compatibility first.
 
 ⬅️ Back to [E2E home](../README.md)

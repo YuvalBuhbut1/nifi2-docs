@@ -21,12 +21,8 @@ Writes files to a **Windows / SMB share**.
 | Conflict resolution | Replace / ignore / fail |
 | Temporary suffix | e.g. `.part`, renamed when complete |
 
-## ⚙️ Under the hood (NiFi 2)
+## ⚙️ Under the hood
 
 `PutSmbFile` with `SmbjClientProviderService`. See [Write to SMB share](../../08-flows/writers/write-to-smb-share.md).
-
-## 🔄 NiFi 2 impact for you
-
-✅ **None.** This building block behaves the same after the move to NiFi 2.
 
 ⬅️ Back to [E2E home](../README.md)

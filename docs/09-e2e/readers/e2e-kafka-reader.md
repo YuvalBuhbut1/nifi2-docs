@@ -22,12 +22,8 @@ Consumes messages from a Kafka topic.
 | Start from | Earliest / latest (first run only) |
 | Headers to keep (optional) | e.g. `traceparent` |
 
-## ⚙️ Under the hood (NiFi 2)
+## ⚙️ Under the hood
 
 `ConsumeKafka` + `Kafka3ConnectionService`. See [Read from Kafka](../../08-flows/readers/read-from-kafka.md).
-
-## 🔄 NiFi 2 impact for you
-
-✅ No change for you: the consumer group is kept, so there's no re‑read and no gap.
 
 ⬅️ Back to [E2E home](../README.md)

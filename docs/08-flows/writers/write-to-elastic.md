@@ -80,12 +80,10 @@ Add `@timestamp` if your data doesn't have it, with `UpdateRecord`:
 | `retry` | Elastic was busy / unavailable (429, 5xx), try again |
 | `failure` | Everything else |
 
-## 🔄 Coming from NiFi 1?
+## 💡 Good to know
 
-- ❌ `PutElasticsearchHttp` ➡️ `PutElasticsearchJson`
-- ❌ `PutElasticsearchHttpRecord` ➡️ `PutElasticsearchRecord`
-- All connection settings moved to `ElasticSearchClientServiceImpl`.
-- `Type` is not needed for Elasticsearch 7+ (leave empty).
+- All connection settings (URLs, auth, TLS, timeouts) live in `ElasticSearchClientServiceImpl`, shared by every Elasticsearch processor.
+- `Type` is not needed for Elasticsearch 7+ (leave it empty).
 
 ## 🧯 Troubleshooting
 

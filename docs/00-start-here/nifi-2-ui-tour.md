@@ -1,6 +1,6 @@
-# 🎨 A tour of the new NiFi 2 UI
+# 🎨 A tour of the NiFi 2 UI
 
-NiFi 2 comes with a completely rebuilt user interface. The concepts are the same (canvas, processors, connections, process groups), but many buttons moved. This tour will get you comfortable in 10 minutes ⏱️.
+This tour shows you around the NiFi 2 user interface: the canvas, the toolbar, the menus and the dialogs you'll use every day. It will get you comfortable in 10 minutes ⏱️.
 
 > 📸 All screenshots were taken on Apache NiFi 2.13.0.
 
@@ -85,12 +85,3 @@ The ☰ button (top‑right) opens the global menu: Summary, Counters, Bulletin 
 | 🔑 Parameter Contexts | ![Parameter contexts](../assets/screenshots/ui-parameter-contexts-list.png) | [Parameter Contexts](../02-nifi-basics/parameter-contexts.md) |
 | 🕰️ Flow Configuration History | ![History](../assets/screenshots/ui-flow-configuration-history.png) | Who changed what and when |
 
-## 🔄 Where did it go? (NiFi 1 ➡️ NiFi 2)
-
-| In NiFi 1 you used... | In NiFi 2 you'll find it... |
-|---|---|
-| Right‑click canvas ➡️ **Upload template** / Templates menu | ❌ Gone. Use **Download / Upload Flow Definition** or **Import from Registry**. See [Templates ➡️ Flow Definitions](../01-migration/templates-to-flow-definitions.md) |
-| Process group ➡️ **Variables** | ❌ Gone. Use **Parameters**. See [Variables ➡️ Parameters](../01-migration/variables-to-parameters.md) |
-| Operate palette on the left | **Operation** panel, same place |
-| Controller Settings ➡️ Registry Clients (NiFi Registry only) | ☰ ➡️ **Controller Settings** ➡️ **Registry Clients** (now also GitLab, GitHub...) |
-| Processor ➡️ Scheduling ➡️ **Event driven** | ❌ Gone. Use **Timer driven** |

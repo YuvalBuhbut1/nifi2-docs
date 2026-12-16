@@ -20,12 +20,8 @@ Consumes messages from a RabbitMQ queue.
 | Queue | Queue name |
 | Credentials | Provided through the E2E request process |
 
-## ⚙️ Under the hood (NiFi 2)
+## ⚙️ Under the hood
 
 `ConsumeAMQP`. See [Read from RabbitMQ](../../08-flows/readers/read-from-rabbitmq.md).
-
-## 🔄 NiFi 2 impact for you
-
-✅ **None.** This building block behaves the same after the move to NiFi 2.
 
 ⬅️ Back to [E2E home](../README.md)

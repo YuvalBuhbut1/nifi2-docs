@@ -21,12 +21,8 @@ Reads the **metadata** of Avro files (schema fingerprint, codec, item count, cus
 | Fingerprint algorithm | CRC-64-AVRO (default), MD5 or SHA-256 |
 | Count items | Whether to count the records |
 
-## ⚙️ Under the hood (NiFi 2)
+## ⚙️ Under the hood
 
 `ExtractAvroMetadata`.
-
-## 🔄 NiFi 2 impact for you
-
-✅ **None.** This building block behaves the same after the move to NiFi 2.
 
 ⬅️ Back to [E2E home](../README.md)

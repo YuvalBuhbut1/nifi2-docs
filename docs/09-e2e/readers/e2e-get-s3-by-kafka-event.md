@@ -21,12 +21,8 @@ Listens to a **Kafka topic** for events that point to **S3 objects**, and fetche
 | Event fields | Which JSON fields hold the bucket and key |
 | S3 endpoint & credentials | Provided through the E2E request process |
 
-## ⚙️ Under the hood (NiFi 2)
+## ⚙️ Under the hood
 
 `ConsumeKafka` + `Kafka3ConnectionService` ➡️ `EvaluateJsonPath` ➡️ `FetchS3Object`. See [Read from Kafka‑S3](../../08-flows/readers/read-from-kafka-s3.md).
-
-## 🔄 NiFi 2 impact for you
-
-✅ No change for you. Behind the scenes the Kafka processors were replaced by the NiFi 2 `ConsumeKafka`; your **consumer group** stays the same, so consumption continues from the same offsets.
 
 ⬅️ Back to [E2E home](../README.md)

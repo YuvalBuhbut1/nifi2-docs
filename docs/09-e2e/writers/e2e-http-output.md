@@ -21,12 +21,8 @@ Sends each item to an **HTTP(S) endpoint** (POST/PUT).
 | Headers | Static or from attributes |
 | Client certificate | For mTLS endpoints |
 
-## ⚙️ Under the hood (NiFi 2)
+## ⚙️ Under the hood
 
 `InvokeHTTP` with an SSL Context Service. See [Read/Write with HTTPS & TLS](../../06-cheat-sheet/read-write-with-https-tls.md).
-
-## 🔄 NiFi 2 impact for you
-
-✅ No change for you. Behind the scenes `PostHTTP` (if it was used) was replaced by `InvokeHTTP`.
 
 ⬅️ Back to [E2E home](../README.md)

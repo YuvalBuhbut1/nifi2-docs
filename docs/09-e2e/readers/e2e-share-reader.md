@@ -21,12 +21,8 @@ Picks up files from a **Windows / SMB share**.
 | After reading | Delete, move to a folder, or keep |
 | Service account | The account E2E uses to access the share |
 
-## ⚙️ Under the hood (NiFi 2)
+## ⚙️ Under the hood
 
 `ListSmb` (primary node) ➡️ load‑balanced ➡️ `FetchSmb`, with `SmbjClientProviderService`. See [Read from SMB share](../../08-flows/readers/read-from-smb-share.md).
-
-## 🔄 NiFi 2 impact for you
-
-✅ **None.** This building block behaves the same after the move to NiFi 2.
 
 ⬅️ Back to [E2E home](../README.md)

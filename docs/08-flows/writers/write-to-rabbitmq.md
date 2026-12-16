@@ -26,9 +26,8 @@ flowchart LR
 
 💡 AMQP properties like `amqp$contentType`, `amqp$deliveryMode` (`2` = persistent), `amqp$correlationId` are taken from FlowFile **attributes** with those names. Set them with `UpdateAttribute`.
 
-## 🔄 Coming from NiFi 1?
+## 💡 Good to know
 
-`PublishAMQP` works the same way. Worth checking:
 - `Delivery Guarantee` = `AT_LEAST_ONCE` if you can't afford to lose messages.
 - `Headers Source` / `Headers Pattern` let you send selected FlowFile attributes as AMQP headers.
 

@@ -48,16 +48,15 @@ Each component metric carries labels to slice by:
 | `nifi_jvm_gc_time` / `nifi_jvm_gc_runs` | Garbage collection |
 | `nifi_jvm_thread_count` | Threads |
 | `cluster_connected_node_count` / `cluster_total_node_count` | Cluster health |
-| `cluster_is_primary_node` / `cluster_is_cluster_coordinator` | 🆕 2.13: which node has which role |
+| `cluster_is_primary_node` / `cluster_is_cluster_coordinator` | Which node has which role |
 | `nifi_version_info` | NiFi version |
 
-## 🔄 Changes from NiFi 1
+## 💡 Good to know
 
-- `cluster_connected_node_count` **no longer has the `connected_nodes` label** (2.12). To get the share of connected nodes, use:
+- `cluster_connected_node_count` has no `connected_nodes` label. To get the share of connected nodes, use:
   ```promql
   cluster_connected_node_count / cluster_total_node_count
   ```
-- 🆕 `cluster_is_primary_node`, `cluster_is_cluster_coordinator` (2.13).
 
 ## 🧪 Useful PromQL
 

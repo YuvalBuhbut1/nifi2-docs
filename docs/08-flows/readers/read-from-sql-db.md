@@ -56,11 +56,11 @@ It remembers the **max value** it saw (processor state) and next time reads only
 
 With an incoming FlowFile, the query runs **per FlowFile** (great for lookups); without one, it runs on the schedule.
 
-## 🔄 Coming from NiFi 1?
+## 💡 Good to know
 
-- Prefer the `*Record` variants (`ExecuteSQLRecord`, `QueryDatabaseTableRecord`) over the Avro‑only ones.
-- 💡 `Database Dialect Service` (`StandardDatabaseDialectService`) can replace the `Database Type` list.
-- 💡 `Password Source` = `PASSWORD_PROVIDER` on the pool for IAM/Vault‑style passwords.
+- Prefer the `*Record` variants (`ExecuteSQLRecord`, `QueryDatabaseTableRecord`): you choose the output format (JSON, CSV, Avro…) with a Record Writer.
+- `Database Dialect Service` (`StandardDatabaseDialectService`) can replace the `Database Type` list.
+- `Password Source` = `PASSWORD_PROVIDER` on the pool for IAM/Vault‑style passwords.
 
 ## 🧯 Troubleshooting
 

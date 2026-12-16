@@ -20,12 +20,8 @@ Extracts the files inside a **ZIP / TAR** archive, each as a separate item.
 | File filter (optional) | e.g. only `.csv` files |
 | Password (optional) | For protected ZIPs |
 
-## ⚙️ Under the hood (NiFi 2)
+## ⚙️ Under the hood
 
 `UnpackContent`. See [Zip / Compress](../../07-logics/zip-compress.md).
-
-## 🔄 NiFi 2 impact for you
-
-✅ **None.** This building block behaves the same after the move to NiFi 2.
 
 ⬅️ Back to [E2E home](../README.md)

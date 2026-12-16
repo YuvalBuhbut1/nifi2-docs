@@ -36,8 +36,8 @@ Right‑click the processor ➡️ **View data provenance**. For each event, com
 
 Right‑click ➡️ **View Documentation**: properties, defaults, relationships, the attributes it **reads** and **writes**, and usage notes. Many "bugs" are a property with a surprising default 🙂.
 
-## 🔄 NiFi 2 specifics
+## 💡 Good to know
 
-- **Properties renamed in 2.7+**: old names from a blog post may not match. Trust the UI.
-- **Processor shows as a ghost** (dashed border, "missing bundle")? The component was removed in NiFi 2: see [Deprecated components](../01-migration/deprecated-components.md).
+- **Property names in old blog posts may not match** your version. Trust the UI and **View Documentation**.
+- **Processor shows as a ghost** (dashed border, "missing bundle")? The component's bundle (NAR) is not installed on this cluster. Contact us to check whether it can be added, or replace it with an available component.
 - **Python processors** log to the NiFi log and show bulletins like any other processor.

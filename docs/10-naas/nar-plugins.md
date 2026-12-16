@@ -1,10 +1,10 @@
 # 🧩 NAR plugins
 
-A **NAR** (NiFi Archive) is a package of custom processors, controller services or reporting tasks. If NiFi doesn't ship a component you need, a NAR (or a [Python processor](../01-migration/scripting-migration.md#-option-2-native-python-processor)) adds it 🔌.
+A **NAR** (NiFi Archive) is a package of custom processors, controller services or reporting tasks. If NiFi doesn't ship a component you need, a NAR (or a [Python processor](../01-building-flows/python-processors.md)) adds it 🔌.
 
-## ⚠️ NiFi 2 changes for NARs
+## ⚠️ Requirements for a NAR
 
-NARs built for NiFi 1 **won't load** in NiFi 2. To work on NiFi 2 a NAR must be:
+To load on our NiFi 2 clusters a NAR must be:
 
 | Requirement | Why |
 |---|---|

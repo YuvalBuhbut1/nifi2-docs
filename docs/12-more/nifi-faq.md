@@ -4,28 +4,28 @@ Quick answers to the questions we get the most 🙋.
 
 <!-- TODO(sierra): merge in the questions from the NiFi 1 "NiFi FAQ" page. -->
 
-## 🔄 NiFi 2 migration
+## 🐣 Getting started
 
-**Do I have to migrate to NiFi 2?**
-Yes 🙂. NiFi 1.x reached its last release (1.28) and gets no more fixes. All NaaS and E2E environments move to NiFi 2. [Migration guide](../01-migration/README.md)
+**Where do I start if I've never used NiFi?**
+Read [NiFi for Dummies](nifi-for-dummies.md), then build [your first flow](../01-building-flows/your-first-flow.md) step by step 🐣.
 
-**Will my flows just work?**
-Most do! Flows using only standard processors and parameters usually migrate without changes. Check the [requirements](../01-migration/requirements-before-migration.md) and run the [checklist](../01-migration/flow-migration-checklist.md).
+**How do I save and share my flow?**
+Put the process group under [version control in GitLab](../03-version-control/README.md). For a one‑off copy, [download a flow definition](../03-version-control/flow-definitions.md).
 
-**Where did templates go?**
-Replaced by Flow Definitions and Git. [Guide](../01-migration/templates-to-flow-definitions.md)
+**How do I keep DEV and PROD values apart?**
+With [Parameter Contexts](../02-nifi-basics/parameter-contexts.md): the same flow, a different context per environment.
 
-**Where did variables go?**
-Replaced by parameters. [Guide](../01-migration/variables-to-parameters.md)
+**Which scripting languages can I use?**
+`ExecuteScript` supports **Groovy** (recommended) and **Clojure** ([Execute Script](../07-logics/execute-script.md)). For bigger logic, write a [Python processor](../01-building-flows/python-processors.md) 🐍.
 
-**My Jython script doesn't work anymore.**
-Jython was removed. Rewrite in Groovy or as a Python processor. [Guide](../01-migration/scripting-migration.md)
-
-**My Kafka processors are "ghosts" (missing).**
-`*_2_6` processors were replaced by `ConsumeKafka`/`PublishKafka`. [Guide](../01-migration/kafka-migration.md)
+**How do I connect to Kafka?**
+`ConsumeKafka` / `PublishKafka` with a `Kafka3ConnectionService`. [Read from Kafka](../08-flows/readers/read-from-kafka.md) · [Write to Kafka](../08-flows/writers/write-to-kafka.md)
 
 **IBM MQ fails with `ClassCastException ... jakarta.jms`.**
 Use the Jakarta IBM MQ client. [Guide](../08-flows/readers/read-from-ibm-mq.md)
+
+**My processor shows as a "ghost" (dashed border, missing bundle).**
+Its NAR is not installed on this cluster. See [Debugging a processor](../06-cheat-sheet/debugging-a-processor.md).
 
 ## 🧱 Everyday NiFi
 

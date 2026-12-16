@@ -31,7 +31,7 @@ flowchart LR
 2. The connection to `Fetch*` is **load balanced** (round robin).
 3. `Fetch*` runs on **all nodes** and does the heavy lifting 💪.
 
-💡 NiFi 2 has a [Flow Analysis Rule](../../00-start-here/whats-new-in-nifi-2.md) (`RequireLoadBalancedConnectionAfterPrimaryNodeSourceProcessor`) that can enforce this pattern.
+💡 NiFi 2 has a **Flow Analysis Rule** (`RequireLoadBalancedConnectionAfterPrimaryNodeSourceProcessor`, under ☰ ➡️ **Controller Settings** ➡️ **Flow Analysis Rules**) that can enforce this pattern.
 
 ## ⚠️ Gotchas
 

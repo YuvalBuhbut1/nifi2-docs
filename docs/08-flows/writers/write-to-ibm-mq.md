@@ -32,11 +32,10 @@ Exactly as for reading, including the **Jakarta** client: see [Read from IBM MQ]
 
 💡 Sending to an MQ consumer that isn't JMS (e.g. a mainframe app)? Set `Destination Name` = `queue:///ORDERS.OUT?targetClient=1`. This tells IBM MQ to drop the JMS (RFH2) header, so the consumer gets only your payload.
 
-## 🔄 Coming from NiFi 1?
+## 💡 Good to know
 
-1. `PutJMS` ➡️ `PublishJMS`.
-2. Switch to the **Jakarta** IBM MQ client and class `com.ibm.mq.jakarta.jms.MQConnectionFactory`.
-3. Review `Attributes to Send as JMS Headers`: `.*` sends every attribute, which some consumers don't like 🙈.
+- Use the **Jakarta** IBM MQ client and class `com.ibm.mq.jakarta.jms.MQConnectionFactory`.
+- Review `Attributes to Send as JMS Headers`: `.*` sends every attribute, which some consumers don't like 🙈.
 
 ## 🧯 Troubleshooting
 

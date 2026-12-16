@@ -20,12 +20,12 @@ Publishes your data to a **Kafka topic**.
 | Message key (optional) | e.g. an ID field, for ordering per key |
 | Headers (optional) | Attributes to send as Kafka headers |
 
-## ⚙️ Under the hood (NiFi 2)
+## ⚙️ Under the hood
 
 `PublishKafka` + `Kafka3ConnectionService`. See [Write to Kafka](../../08-flows/writers/write-to-kafka.md).
 
-## 🔄 NiFi 2 impact for you
+## 💡 Good to know
 
-⚠️ NiFi 2 publishes with **transactions** by default. If the E2E producer user lacks transactional ACLs on your cluster, we turn transactions off; tell us if your consumers rely on `read_committed`.
+⚠️ Messages are published with Kafka **transactions** by default. If the E2E producer user lacks transactional ACLs on your cluster, we turn transactions off; tell us if your consumers rely on `read_committed`.
 
 ⬅️ Back to [E2E home](../README.md)

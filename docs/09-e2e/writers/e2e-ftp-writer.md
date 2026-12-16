@@ -21,12 +21,8 @@ Uploads files to an **FTP / SFTP** server.
 | File name | Keep the original or build one |
 | Conflict resolution | Replace / ignore / fail / rename |
 
-## ⚙️ Under the hood (NiFi 2)
+## ⚙️ Under the hood
 
 `PutFTP` / `PutSFTP`.
-
-## 🔄 NiFi 2 impact for you
-
-✅ **None.** This building block behaves the same after the move to NiFi 2.
 
 ⬅️ Back to [E2E home](../README.md)

@@ -20,12 +20,8 @@ Inserts or upserts documents into a **MongoDB** collection.
 | Mode | Insert / upsert |
 | Key fields | For upsert |
 
-## ⚙️ Under the hood (NiFi 2)
+## ⚙️ Under the hood
 
 `PutMongoRecord` with `MongoDBControllerService`. See [Write to Mongo](../../08-flows/writers/write-to-mongo.md).
-
-## 🔄 NiFi 2 impact for you
-
-✅ **None.** This building block behaves the same after the move to NiFi 2.
 
 ⬅️ Back to [E2E home](../README.md)

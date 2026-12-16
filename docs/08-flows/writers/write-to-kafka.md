@@ -39,11 +39,9 @@ Same as for reading: see [Read from Kafka ➡️ controller services](../readers
 | Key from a record field | `Message Key Field` = `orderId` (with records) |
 | Send key/value/headers from a wrapper record | `Publish Strategy` = `USE_WRAPPER` |
 
-## 🔄 Coming from NiFi 1?
+## 💡 Good to know
 
-`PublishKafka_2_6` / `PublishKafkaRecord_2_6` ➡️ `PublishKafka`. Property mapping: [Kafka migration](../../01-migration/kafka-migration.md#-step-3-replace-the-publisher).
-
-⚠️ `Transactions Enabled` is **on** by default in NiFi 2. If your producer user has no transactional ACLs you'll see `TransactionalIdAuthorizationException`.
+⚠️ `Transactions Enabled` is **on** by default. If your producer user has no transactional ACLs you'll see `TransactionalIdAuthorizationException`: either ask for the ACLs or set it to `false`.
 
 ## 🧯 Troubleshooting
 

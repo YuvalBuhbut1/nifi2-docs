@@ -22,12 +22,8 @@ Combines many small JSON items into **bigger batches** before writing them.
 | Max wait time | Release a batch after e.g. `5 min` even if it's not full |
 | Group by (optional) | Merge only items with the same value of an attribute |
 
-## ⚙️ Under the hood (NiFi 2)
+## ⚙️ Under the hood
 
 `MergeRecord` with `JsonTreeReader` / `JsonRecordSetWriter`: one valid JSON array (or NDJSON). See [Merge Content / Record](../../07-logics/merge-content-record.md).
-
-## 🔄 NiFi 2 impact for you
-
-✅ **None.** This building block behaves the same after the move to NiFi 2.
 
 ⬅️ Back to [E2E home](../README.md)

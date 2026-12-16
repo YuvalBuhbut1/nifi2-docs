@@ -34,7 +34,7 @@ flowchart LR
 
 - **Per node!** In a 3‑node cluster each node allows the rate ➡️ 3x in total. Either divide the limit by the number of nodes, or route to a **single node** first (connection ➡️ Load Balance Strategy = `Single node`).
 - With `Hold FlowFile`, waiting FlowFiles stay in the **incoming queue**: expect it to grow and set backpressure accordingly 🚦.
-- 🆕 NiFi 2.4 removed `ListenHTTP`'s *Max Data to Receive per Second*. Put `ControlRate` right after `ListenHTTP` instead.
+- Need to rate‑limit incoming HTTP data? `ListenHTTP` has no rate setting: put `ControlRate` right after it.
 
 ## 🕰️ Simpler alternative: the Run Schedule
 

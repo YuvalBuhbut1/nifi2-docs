@@ -27,4 +27,4 @@ Your NaaS cluster is yours to build on, within a few rules that keep it healthy 
 
 ## 📏 Supported versions
 
-We support the NiFi version we deploy. When a new version is announced, upgrade within the agreed window (see [Upgrade your environment](upgrade-your-environment.md)).
+We support the NiFi version we deploy. When a new version is announced, upgrade within the agreed window.

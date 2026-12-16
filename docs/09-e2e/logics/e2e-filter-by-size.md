@@ -21,12 +21,8 @@ Passes or drops data according to its **size**, e.g. drop empty files or send fi
 | Maximum size | e.g. `100 MB` |
 | What to do with the rest | Drop, or send to another writer |
 
-## ⚙️ Under the hood (NiFi 2)
+## ⚙️ Under the hood
 
 `RouteOnAttribute` on the `fileSize` attribute, e.g. `${fileSize:gt(104857600)}`. See [Route on attribute](../../07-logics/route-on-attribute.md).
-
-## 🔄 NiFi 2 impact for you
-
-✅ **None.** This building block behaves the same after the move to NiFi 2.
 
 ⬅️ Back to [E2E home](../README.md)

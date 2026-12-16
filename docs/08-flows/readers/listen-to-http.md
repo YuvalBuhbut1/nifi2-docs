@@ -65,10 +65,11 @@ flowchart LR
 3. 🏷️ `EvaluateJsonPath` extracts `order.id`.
 4. 📨 `PublishKafka` sends it to `orders-incoming` with `traceparent` as a header.
 
-## 🔄 Coming from NiFi 1?
+## 💡 Good to know
 
-- ❌ `Max Data to Receive per Second` was removed in 2.4.0: add `ControlRate` after `ListenHTTP` ([Limiting rates](../../07-logics/limiting-rates.md)).
-- 💡 Good to know: `HTTP Protocols` enables HTTP/2, and `Listening Port for Health Check Requests` opens a separate port that answers health checks (for load balancers).
+- Need to limit how fast data comes in? Add `ControlRate` right after `ListenHTTP` ([Limiting rates](../../07-logics/limiting-rates.md)).
+- `HTTP Protocols` enables HTTP/2.
+- `Listening Port for Health Check Requests` opens a separate port that answers health checks (handy for load balancers).
 
 <!-- SCREENSHOT-NEEDED: how the NaaS listener is exposed (OpenShift Route/Service) if customers configure it themselves. -->
 

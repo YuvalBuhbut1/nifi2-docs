@@ -18,12 +18,8 @@ Removes one or more **fields** from Avro records (e.g. sensitive columns) before
 |---|---|
 | Fields to remove | Field names / record paths, e.g. `/ssn`, `/internalNotes` |
 
-## ⚙️ Under the hood (NiFi 2)
+## ⚙️ Under the hood
 
 `RemoveRecordField` with `AvroReader` / `AvroRecordSetWriter`.
-
-## 🔄 NiFi 2 impact for you
-
-✅ **None.** This building block behaves the same after the move to NiFi 2.
 
 ⬅️ Back to [E2E home](../README.md)

@@ -17,10 +17,10 @@
 2. Add your NaaS URL(s), e.g. `https://<my-naas>/nifi`.
 3. Save ✅.
 
-## 🆕 NiFi 2 notes
+## 🔐 The login page
 
-The NiFi 2 UI has a **new login page**:
+This is the NiFi 2 login page that the extension fills in for you:
 
 ![NiFi 2 login page](../assets/screenshots/ui-login.png)
 
-If auto login stops working after your cluster moves to NiFi 2, update the extension to the latest version, or [contact us](../00-start-here/when-to-contact-whom.md).
+If auto login stops working, update the extension to the latest version, or [contact us](../00-start-here/when-to-contact-whom.md).

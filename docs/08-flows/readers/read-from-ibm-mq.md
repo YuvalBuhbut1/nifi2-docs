@@ -9,17 +9,17 @@ flowchart LR
     C -->|success| P[Process...]
 ```
 
-## ⚠️ The big NiFi 2 change: Jakarta JMS
+## ⚠️ Use the Jakarta IBM MQ client
 
-NiFi 2 uses **Jakarta Messaging** (`jakarta.jms`) instead of the old `javax.jms`. That means:
+NiFi 2 uses **Jakarta Messaging** (`jakarta.jms`). The IBM MQ client must match:
 
-| | NiFi 1 | NiFi 2 |
-|---|---|---|
-| IBM MQ client jar | `com.ibm.mq.allclient` | **`com.ibm.mq.jakarta.client`** |
-| Connection factory class | `com.ibm.mq.jms.MQConnectionFactory` | **`com.ibm.mq.jakarta.jms.MQConnectionFactory`** |
-| MQ client version | any | **9.3 or newer** (Jakarta support) |
+| | Use |
+|---|---|
+| IBM MQ client jar | **`com.ibm.mq.jakarta.client`** |
+| Connection factory class | **`com.ibm.mq.jakarta.jms.MQConnectionFactory`** |
+| MQ client version | **9.3 or newer** |
 
-If you keep the old jar/class you'll get:
+With the older `javax` jar (`com.ibm.mq.allclient`) or class you'll get:
 ```text
 ClassCastException: class com.ibm.mq.jms.MQConnectionFactory cannot be cast to class jakarta.jms.ConnectionFactory
 ```
@@ -65,11 +65,10 @@ ClassCastException: class com.ibm.mq.jms.MQConnectionFactory cannot be cast to c
 - Runs on all nodes; MQ hands each message to one consumer ✅.
 - `Concurrent Tasks` 1‑4 per node is usually plenty.
 
-## 🔄 Coming from NiFi 1?
+## 💡 Good to know
 
-1. `GetJMSQueue` / `GetJMSTopic` are gone ➡️ `ConsumeJMS`.
-2. Replace the IBM MQ client jar with the **Jakarta** one and change the factory class (see the table above) 🔁.
-3. Check that the MQ server/client is **9.3+**. Older servers usually work with a newer client, but test it.
+- Use the **Jakarta** IBM MQ client jar and the factory class from the table above. The older `javax` client will not load 🔁.
+- The client should be **9.3+**. Older MQ servers usually work with a newer client, but test it first.
 
 ## 🧯 Troubleshooting
 

@@ -39,7 +39,7 @@ When a processor **yields**, the **whole processor** pauses for the **Yield Dura
 | Setting | `Penalty Duration` | `Yield Duration` |
 | Who decides? | The processor's code | The processor's code |
 
-## 🔁 Retry relationships (NiFi 1.16+ and NiFi 2)
+## 🔁 Retry relationships
 
 In the **Relationships** tab you can mark a relationship (e.g. `failure`) as **retry**: NiFi keeps the FlowFile in the processor and tries again with a **back‑off** (Penalize or Yield) up to a number of attempts, before routing it.
 

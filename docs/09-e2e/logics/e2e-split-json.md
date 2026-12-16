@@ -18,12 +18,8 @@ Splits a JSON array into **separate messages**, one per element.
 |---|---|
 | JsonPath of the array | e.g. `$` or `$.items` |
 
-## ⚙️ Under the hood (NiFi 2)
+## ⚙️ Under the hood
 
 `SplitJson` (or `SplitRecord` for large volumes).
-
-## 🔄 NiFi 2 impact for you
-
-✅ **None.** This building block behaves the same after the move to NiFi 2.
 
 ⬅️ Back to [E2E home](../README.md)

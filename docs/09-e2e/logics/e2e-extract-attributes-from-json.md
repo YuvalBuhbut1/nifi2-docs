@@ -21,12 +21,8 @@ Reads values from your **JSON** messages (with JsonPath) and keeps them as **met
 | JsonPath | Where the value is, e.g. `$.orderId` |
 | If not found | Ignore / fail |
 
-## ⚙️ Under the hood (NiFi 2)
+## ⚙️ Under the hood
 
 `EvaluateJsonPath` with `Destination` = `flowfile-attribute`. See [Extract content to attributes](../../07-logics/extract-content-to-attributes.md).
-
-## 🔄 NiFi 2 impact for you
-
-✅ **None.** This building block behaves the same after the move to NiFi 2.
 
 ⬅️ Back to [E2E home](../README.md)

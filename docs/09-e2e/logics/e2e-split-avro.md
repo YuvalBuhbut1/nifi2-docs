@@ -18,12 +18,8 @@ Splits an Avro file into **smaller** Avro files (e.g. one record or N records ea
 |---|---|
 | Records per split | e.g. `1` or `1000` |
 
-## ⚙️ Under the hood (NiFi 2)
+## ⚙️ Under the hood
 
 `SplitAvro` (or `SplitRecord` with Avro reader/writer).
-
-## 🔄 NiFi 2 impact for you
-
-✅ **None.** This building block behaves the same after the move to NiFi 2.
 
 ⬅️ Back to [E2E home](../README.md)

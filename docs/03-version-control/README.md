@@ -1,6 +1,6 @@
 # 🗂️ Version control in NiFi 2
 
-Version control lets you **save, compare, roll back and share** your flows, just like code 💾. In NiFi 2 you can version flows **directly in GitLab**: no separate NiFi Registry server needed 🎉.
+Version control lets you **save, compare, roll back and share** your flows, just like code 💾. In NiFi 2 you version flows **directly in GitLab** 🎉.
 
 ```mermaid
 flowchart LR
@@ -70,4 +70,4 @@ To **import** a versioned flow, drag the **Import from Registry** icon (☁️) 
 - 🔌 [Connect your NaaS to a GitLab repo](connect-naas-to-gitlab.md)
 - 🧭 [Working methodology](working-methodology.md): branches, buckets, dev ➡️ prod
 - 🤖 [GitLab CI templates reference](gitlab-ci-templates.md)
-- 🧓 [NiFi Registry (legacy)](nifi-registry-legacy.md) and how to move off it
+- 📄 [Flow definitions: download and upload](flow-definitions.md)

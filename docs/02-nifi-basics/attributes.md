@@ -41,11 +41,62 @@ Processors add their own: `kafka.topic`, `s3.bucket`, `http.headers.*`, `record.
 
 ## 👀 Viewing attributes
 
-- **In a queue:** right‑click the connection ➡️ **List queue** ➡️ click a FlowFile's ℹ️ icon ➡️ **Attributes** tab.
+- **In a queue:** right‑click the connection ➡️ **List Queue** ➡️ **⋮** ➡️ **View details** ➡️ **Attributes** tab.
 
-![Queue listing](../assets/screenshots/ui-queue-listing.png)
+![FlowFile attributes](../assets/screenshots/ui-flowfile-attributes.png)
 
 - **In history:** [Data Provenance](data-provenance.md) shows attributes **before and after** every step.
+
+## 🛠️ Walkthrough: pull a value out of JSON and route on it
+
+A very common pattern: the content is JSON, and you want to make a decision based on one field.
+
+```mermaid
+flowchart LR
+    A[ConsumeKafka] --> E[EvaluateJsonPath<br/>Extract order fields]
+    E -->|matched| R[RouteOnAttribute<br/>By status]
+    R -->|new| N[Handle new orders]
+    R -->|cancelled| C[Handle cancellations]
+    R -->|unmatched| U[Log unknown status]
+```
+
+**1. `EvaluateJsonPath`** copies fields from the content into attributes:
+
+| Property | Value |
+|---|---|
+| `Destination` | `flowfile-attribute` |
+| `Return Type` | `auto-detect` |
+| `Path Not Found Behavior` | `ignore` (or `warn` while testing) |
+| ➕ `order.id` | `$.order.id` |
+| ➕ `order.status` | `$.order.status` |
+
+Each ➕ dynamic property becomes one attribute. The content is not changed.
+
+**2. `RouteOnAttribute`** sends the FlowFile on by attribute value:
+
+| Property | Value |
+|---|---|
+| `Routing Strategy` | `Route to Property name` |
+| ➕ `new` | `${order.status:equals('NEW')}` |
+| ➕ `cancelled` | `${order.status:equals('CANCELLED')}` |
+
+Each ➕ property becomes a **relationship** with the same name. FlowFiles that match none go to `unmatched`.
+
+**3. Check it:** stop the processors after `RouteOnAttribute`, let a few FlowFiles queue, and [list the queue](../01-building-flows/connections-and-queues.md#-looking-inside-a-queue) to see the new attributes 👀.
+
+More routing patterns: [Route on attribute](../07-logics/route-on-attribute.md).
+
+## 🧭 Attributes that matter to writers
+
+Many writers use attributes **by default**, so setting them earlier in the flow changes the output:
+
+| Attribute | Used by |
+|---|---|
+| `filename` | File name for `PutSmbFile`, `PutSFTP`, `PutFile`, and the default `Object Key` of `PutS3Object` |
+| `mime.type` | `Content-Type` of `InvokeHTTP` and `PutS3Object` |
+| `kafka.key` | Message key for `PublishKafka` (when `Kafka Key` is not set) |
+
+💡 Set them with `UpdateAttribute` right before the writer, for example `filename` = `${order.id}.json`.
 
 ## ⚠️ Good practices
 
